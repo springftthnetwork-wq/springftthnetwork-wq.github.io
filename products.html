@@ -18,7 +18,7 @@
     <a href="index.html#quality">Quality</a>
     <a href="qtsa-adapter.html">QSFP to SFP adapter</a>
     <a href="products.html">Full catalog</a>
-    <a href="mailto:sales@taisunop.com?subject=Optical%20module%20quotation%20request" class="btn teal">Request a quote</a>
+    <a href="https://wa.me/8613421318494?text=Hi%20Mia%2C%20I%27d%20like%20a%20quote%20on%20optical%20modules.%20Could%20you%20help%20with%20pricing%3F" class="btn teal" target="_blank" rel="noopener">Request a quote</a>
   </nav>
   <button class="burger" aria-label="Toggle menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
 </div></header>
@@ -26,7 +26,7 @@
 <section class="page-hero"><div class="wrap">
   <span class="kicker">Optical module catalog</span>
   <h1>Full transceiver range, with the parameters you need</h1>
-  <p class="sub">Each model below is listed with its published specification. Use the filters to narrow by speed, then request a quote with the model number in the subject line.</p>
+  <p class="sub">Each model below is listed with its published specification. Use the filters to narrow by speed, then send us the model number on WhatsApp for a quote.</p>
   <div class="filters" id="filters"></div>
   <input class="search" id="search" type="search" placeholder="Search model, form factor, reach…" aria-label="Search catalog">
 </div></section>
@@ -50,7 +50,7 @@
 <footer><div class="wrap">
   <div><img src="assets/logo/logo-light.svg" alt="Taisun Optical"><p>Shenzhen Taisun Optical Technology Co., Ltd.<br>Professional optical module supplier · SFP to OSFP, 10G to 800G.</p></div>
   <div><h5>Products</h5><a href="products.html">Full catalog</a><a href="index.html#families">10G / 25G modules</a><a href="index.html#families">100G / 200G modules</a><a href="index.html#families">400G / 800G modules</a><a href="index.html#families">DAC &amp; AOC cables</a><a href="qtsa-adapter.html">QSFP to SFP adapter</a></div>
-  <div><h5>Contact</h5><a href="mailto:sales@taisunop.com">sales@taisunop.com</a><a href="https://wa.me/8613421318494" target="_blank" rel="noopener">WhatsApp +86 134 2131 8494</a><a href="contact.html">Contact details</a><a href="mailto:sales@taisunop.com?subject=Optical%20module%20quotation%20request">Request a quote</a><span>Shenzhen, China</span></div>
+  <div><h5>Contact</h5><a href="mailto:sales@taisunop.com">sales@taisunop.com</a><a href="https://wa.me/8613421318494" target="_blank" rel="noopener">WhatsApp +86 134 2131 8494</a><a href="contact.html">Contact details</a><a href="https://wa.me/8613421318494?text=Hi%20Mia%2C%20I%27d%20like%20a%20quote%20on%20optical%20modules.%20Could%20you%20help%20with%20pricing%3F" target="_blank" rel="noopener">Request a quote</a><span>Shenzhen, China</span></div>
   <div class="bottom" style="grid-column:1/-1">© 2026 Taisun Optical. All specifications subject to the agreed datasheet for each order.</div>
 </div></footer>
 
@@ -70,15 +70,23 @@ CATS.forEach(c=>{
   filters.appendChild(b);
 });
 
+function waLink(text){
+  return 'https://wa.me/8613421318494?text='+encodeURIComponent(text);
+}
+
 function quoteLink(p){
-  const subject=encodeURIComponent('Quotation request - '+p.model+' ('+p.name+')');
-  const body=encodeURIComponent('Hello,\n\nPlease quote '+p.model+' / '+p.name+'.\n\nQuantity: \nSwitch/platform: \nRequired reach: \nTarget delivery: \n\nThank you.');
+  return waLink('Hi Mia, please quote '+p.model+' / '+p.name+'.\nQuantity: \nSwitch/platform: \nRequired reach: \nTarget delivery: \nThank you.');
+}
+
+function datasheetLink(p){
+  const subject=encodeURIComponent('Datasheet request - '+p.model+' ('+p.name+')');
+  const body=encodeURIComponent('Hello,\n\nPlease send the datasheet for '+p.model+' / '+p.name+'.\n\nThank you.');
   return 'mailto:sales@taisunop.com?subject='+subject+'&body='+body;
 }
 
 function card(p){
-  const q = p.link ? p.link + '#contact' : quoteLink(p);
-  const d = p.datasheet || quoteLink(p);
+  const q = quoteLink(p);
+  const d = p.datasheet || datasheetLink(p);
   const dt = p.datasheet ? 'Download datasheet →' : 'Request datasheet →';
   const rate = (p.cat==='Cables'||p.cat==='Adapters') ? 'See product page' : p.cat+' aggregate';
   return `<article class="card">
@@ -92,7 +100,7 @@ function card(p){
         <dt>Connector</dt><dd>${p.conn}</dd>
         <dt>Case temp.</dt><dd>${p.temp}</dd>
       </dl>
-      <div class="actions"><a class="btn" href="${q}">Request quote</a><a href="${d}"${p.datasheet?' target="_blank" rel="noopener"':''}>${dt}</a></div>
+      <div class="actions"><a class="btn" href="${q}" target="_blank" rel="noopener">Request quote</a><a href="${d}"${p.datasheet?' target="_blank" rel="noopener"':''}>${dt}</a></div>
       <details><summary>Full specification</summary>
         <table><tbody>
           <tr><th>Model</th><td>${p.model}</td></tr>

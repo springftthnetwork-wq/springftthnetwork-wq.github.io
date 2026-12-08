@@ -4,18 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>QSFP to SFP Adapter (QTSA) — Use 10G/25G SFP in a QSFP Port | Taisun Optical</title>
-<meta name="description" content="QSFP to SFP adapter (QTSA/QSA) lets a 40G/100G QSFP-only port accept 10G or 25G SFP+/SFP28 modules. SFF-8665/SFF-8432 compliant, -40 to 85C, no switch replacement. Factory direct from Shenzhen.">
-<meta name="keywords" content="QSFP to SFP adapter, QTSA, QSA module, QSFP to SFP+ adapter, use SFP in QSFP port, 40G to 10G adapter, 100G to 25G, QSFP port downgrade, SFP28 adapter, optical transceiver factory">
+<meta name="description" content="QSFP to SFP adapter (QTSA/QSA) lets a 40G/100G QSFP-only port accept 10G or 25G SFP+/SFP28 modules. SFF-8665/SFF-8432 compliant, -40 to 85C, no switch replacement. Supplied from Shenzhen by a professional optical module supplier.">
+<meta name="keywords" content="QSFP to SFP adapter, QTSA, QSA module, QSFP to SFP+ adapter, use SFP in QSFP port, 40G to 10G adapter, 100G to 25G, QSFP port downgrade, SFP28 adapter, optical module supplier">
 <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/track.js" defer></script>
 </head>
 <body>
-<div class="topbar"><div class="wrap"><span>Shenzhen optical transceiver factory · 10G → 800G</span><span><b>Factory direct</b> · OEM / ODM welcome</span></div></div>
+<div class="topbar"><div class="wrap"><span>Professional optical module supplier · Shenzhen · 10G → 800G</span><span><b>Spec-matched supply</b> · OEM / ODM welcome</span></div></div>
 <header class="nav"><div class="wrap">
   <a href="index.html" class="logo" aria-label="Taisun Optical home"><img src="assets/logo/logo.svg" alt="Taisun Optical"></a>
   <nav class="menu" id="menu">
     <a href="index.html#families">Product lines</a>
-    <a href="index.html#capability">Factory</a>
+    <a href="index.html#capability">Why us</a>
     <a href="qtsa-adapter.html">QSFP to SFP adapter</a>
     <a href="products.html">Full catalog</a>
     <a href="#contact" class="btn teal">Request a quote</a>
@@ -80,6 +81,30 @@
   <p class="note">Compatibility is subject to the SFP module's own specification and the host switch. The adapter does not promise compatibility with every switch model — send us your switch model and target optics and we will confirm before quoting.</p>
 </div></section>
 
+<!-- Switch platform matrix -->
+<section class="soft"><div class="wrap">
+  <div class="sec-head">
+    <span class="kicker">Switch platform check</span>
+    <h2>Will it work in your switch?</h2>
+    <p class="sub">Preliminary summary compiled from public vendor documentation, product listings and Q&amp;A. Status is indicative only — we confirm against your exact switch model and port layout before quoting.</p>
+  </div>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Platform</th><th>40G → 10G QSA</th><th>100G → 25G QSA28</th><th>What to check</th></tr></thead>
+    <tbody>
+      <tr><td>Cisco Nexus 9000 / 3000</td><td><span class="st st-warn">Restricted</span></td><td><span class="st st-warn">Restricted</span></td><td>QSA/CVR type widely listed; confirm the exact port and adjacent-port rules.</td></tr>
+      <tr><td>Cisco Catalyst 9200 / 9300 / 9500</td><td><span class="st st-no">Not supported</span></td><td><span class="st st-no">Not supported</span></td><td>Public listings commonly exclude these Catalyst platforms. Do not order without confirmation.</td></tr>
+      <tr><td>NVIDIA / Mellanox SN switches &amp; ConnectX NICs</td><td><span class="st st-yes">Reported compatible</span></td><td><span class="st st-yes">Reported compatible</span></td><td>MAM1Q00A-QSA / QSA28 type is the common reference part.</td></tr>
+      <tr><td>Arista 7050 / 7060</td><td><span class="st st-yes">Reported compatible</span></td><td><span class="st st-warn">Restricted</span></td><td>Generic QSA is commonly used; confirm port speed config.</td></tr>
+      <tr><td>Juniper QFX / EX</td><td><span class="st st-warn">Restricted</span></td><td><span class="st st-warn">Restricted</span></td><td>Confirm port configuration and optics coding.</td></tr>
+      <tr><td>Dell Force10 / S-series</td><td><span class="st st-yes">Reported compatible</span></td><td><span class="st st-warn">Restricted</span></td><td>407-BBRO type commonly referenced for 40G → 10G.</td></tr>
+      <tr><td>Nokia</td><td><span class="st st-yes">Reported compatible</span></td><td><span class="st st-warn">Restricted</span></td><td>474938A type commonly referenced for 40G → 10G.</td></tr>
+      <tr><td>H3C / Extreme</td><td><span class="st st-yes">Reported compatible</span></td><td><span class="st st-warn">Restricted</span></td><td>Generic QSA type; confirm with your exact switch model.</td></tr>
+      <tr><td>Whitebox / generic switches</td><td><span class="st st-warn">Conditional</span></td><td><span class="st st-warn">Conditional</span></td><td>Usually works with MSA-compliant QSFP cages; send us the model to confirm.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note"><b>Legend:</b> <span class="st st-yes">Reported compatible</span> = public sources list this as working · <span class="st st-warn">Restricted / Conditional</span> = works in some port configurations, confirm first · <span class="st st-no">Not supported</span> = public sources commonly report failure. This table is not a test certificate for your switch.</p>
+</div></section>
+
 <!-- Specs -->
 <section class="soft" id="specs"><div class="wrap">
   <div class="sec-head">
@@ -138,17 +163,58 @@
   <p class="note"><b>Installation note:</b> Some switch platforms restrict where a 10G SFP adapter may be installed (for example, not in a port paired with an active 40GE optic on the adjacent port, and not on a port with an enabled configuration). Tell us your switch model and we will confirm the supported port arrangement.</p>
 </div></section>
 
-<!-- CTA -->
-<section id="contact"><div class="wrap"><div class="cta-band">
-  <div><h2>Need a QSFP to SFP adapter quote?</h2><p>Send your switch model, target SFP/SFP28 module and quantity. We will confirm compatibility, unit price and delivery from Shenzhen.</p></div>
-  <a class="btn" href="mailto:sales@taisunop.com?subject=QTSA%20QSFP%20to%20SFP%20adapter%20quotation">Email sales@taisunop.com</a>
-</div></div></section>
+<!-- Ordering -->
+<section><div class="wrap">
+  <div class="sec-head">
+    <span class="kicker">Ordering</span>
+    <h2>Samples, labeling and delivery</h2>
+    <p class="sub">No price is published online — every quote is built around your switch, optics and quantity.</p>
+  </div>
+  <div class="grid g3">
+    <div class="feature"><div class="ico">01</div><h3>Sample: 1 pc, charged</h3><p>Samples start from one piece and are charged, not free. Sample lead time is 1–3 days from Shenzhen. Sample price is quoted with your exact configuration.</p></div>
+    <div class="feature"><div class="ico">02</div><h3>Volume: 3–10 days</h3><p>Production lead time for volume orders is 3–10 days, confirmed in the quotation. Every adapter is checked in a switch before packing; a lot-level test report is available.</p></div>
+    <div class="feature"><div class="ico">03</div><h3>OEM label: MOQ 500 pcs</h3><p>OEM / ODM labeling and neutral packaging are both available. Custom label MOQ is 500 pcs. Send your artwork and we will confirm the label layout.</p></div>
+  </div>
+  <p class="note"><b>Ordering summary:</b> sample 1 pc (charged, 1–3 days) · volume 3–10 days · OEM label MOQ 500 pcs. Shipping terms and final pricing are stated in the quotation. <a href="assets/qtsa-datasheet.pdf" target="_blank" rel="noopener"><b>Download the QTSA datasheet (PDF)</b></a> — preliminary specification, final parameters confirmed per order.</p>
+</div></section>
+
+<!-- CTA / real form -->
+<section id="contact"><div class="wrap">
+  <div class="cta-band">
+    <div><h2>Need a QSFP to SFP adapter quote?</h2><p>Send your switch model, target SFP/SFP28 module and quantity. We will confirm compatibility, unit price and delivery from Shenzhen.</p></div>
+    <a class="btn" href="assets/qtsa-datasheet.pdf" target="_blank" rel="noopener">Download datasheet</a>
+  </div>
+  <form class="rfq-form" id="qtsaForm" action="https://formsubmit.co/sales@taisunop.com" method="POST">
+    <input type="hidden" name="_subject" value="QSA quotation request - Taisun Optical">
+    <input type="hidden" name="_next" value="thanks.html">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+    <div class="form-grid">
+      <label>Your name *<input type="text" name="name" required autocomplete="name"></label>
+      <label>Company *<input type="text" name="company" required autocomplete="organization"></label>
+      <label>Email *<input type="email" name="email" required autocomplete="email"></label>
+      <label>Country<input type="text" name="country" autocomplete="country-name"></label>
+      <label>Switch platform / model *<input type="text" name="switch_model" required placeholder="e.g. Cisco Nexus 93180YC-EX"></label>
+      <label>Adapter type *<select name="adapter_type" required><option value="">Select</option><option value="TS-QTSA-I0A (40G to 10G)">TS-QTSA-I0A — 40G to 10G</option><option value="TS-QTSA-M-I0A (40G to 10G)">TS-QTSA-M-I0A — 40G to 10G</option><option value="QSFP28 to SFP28 (100G to 25G)">QSFP28 to SFP28 — 100G to 25G</option><option value="Not sure - please advise">Not sure — please advise</option></select></label>
+      <label>Quantity *<input type="text" name="quantity" required placeholder="e.g. 20 pcs"></label>
+      <label>Target SFP / SFP28 module<input type="text" name="optics" placeholder="e.g. SFP-10G-LR, 10 km SMF"></label>
+      <label>Target delivery<input type="text" name="delivery" placeholder="e.g. before 2027-01"></label>
+      <label>Label requirement<select name="label"><option value="Neutral">Neutral</option><option value="OEM / ODM">OEM / ODM</option><option value="No preference">No preference</option></select></label>
+    </div>
+    <label class="full">Anything else we should know?<textarea name="message" rows="3" placeholder="Port layout, existing optics, project background..."></textarea></label>
+    <div class="form-foot">
+      <button class="btn teal" type="submit" id="qtsaSubmit">Send quotation request →</button>
+      <span>Or email <a href="mailto:sales@taisunop.com">sales@taisunop.com</a> directly.</span>
+    </div>
+  </form>
+</div></section>
 </main>
 
 <footer><div class="wrap">
-  <div><img src="assets/logo/logo-light.svg" alt="Taisun Optical"><p>Shenzhen Taisun Optical Technology Co., Ltd.<br>Optical transceiver factory · SFP to OSFP, 10G to 800G.</p></div>
+  <div><img src="assets/logo/logo-light.svg" alt="Taisun Optical"><p>Shenzhen Taisun Optical Technology Co., Ltd.<br>Professional optical module supplier · SFP to OSFP, 10G to 800G.</p></div>
   <div><h5>Products</h5><a href="products.html">Full catalog</a><a href="qtsa-adapter.html">QSFP to SFP adapter</a><a href="index.html#families">10G / 25G modules</a><a href="index.html#families">400G / 800G modules</a></div>
-  <div><h5>Contact</h5><a href="mailto:sales@taisunop.com">sales@taisunop.com</a><a href="index.html#contact">Request a quote</a><span>Shenzhen, China</span></div>
+  <div><h5>Contact</h5><a href="mailto:sales@taisunop.com">sales@taisunop.com</a><a href="https://wa.me/8613421318494" target="_blank" rel="noopener">WhatsApp +86 134 2131 8494</a><a href="contact.html">Contact details</a><a href="#contact">Request a quote</a><span>Shenzhen, China</span></div>
   <div class="bottom" style="grid-column:1/-1">© 2026 Taisun Optical. All specifications subject to the agreed datasheet for each order.</div>
 </div></footer>
 </body>

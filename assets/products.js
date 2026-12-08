@@ -34,7 +34,8 @@ const PRODUCTS = [
   {id:"ts-aoc-25g-sfp28",name:"25G SFP28 Active Optical Cable",model:"TS-AOC-25G-SFP28",cat:"Cables",form:"SFP28 AOC",img:"sfp28-aoc.jpg",reach:"Up to 100 m",wave:"Active optical cable",conn:"SFP28 to SFP28",temp:"0–70 °C",power:"Per spec sheet",std:"IEEE 802.3by · SFF-8431",note:"Custom lengths available"},
   {id:"ts-dac-100g-qsfp28",name:"100G QSFP28 Passive DAC",model:"TS-DAC-100G-Q28",cat:"Cables",form:"QSFP28 DAC",img:"qsfp28-dac.jpg",reach:"Up to 5 m (passive)",wave:"Passive copper",conn:"QSFP28 to QSFP28",temp:"0–70 °C",power:"Passive",std:"SFF-8436 · 100 Gigabit Ethernet",note:"4 × 25 Gbps, custom lengths"},
   {id:"ts-aoc-100g-qsfp28",name:"100G QSFP28 Active Optical Cable",model:"TS-AOC-100G-Q28",cat:"Cables",form:"QSFP28 AOC",img:"qsfp28-aoc.jpg",reach:"Up to 100 m",wave:"Active optical cable",conn:"QSFP28 to QSFP28",temp:"0–70 °C",power:"< 2.5 W per end",std:"SFF-8679 · SFF-8661",note:"103.1 Gbps aggregate"},
-  {id:"ts-dac-400g-qdd",name:"400G QSFP-DD Passive DAC",model:"TS-DAC-400G-QDD",cat:"Cables",form:"QSFP-DD DAC",img:"qsfp28-dac.jpg",reach:"Up to 3 m",wave:"Passive copper",conn:"QSFP-DD to QSFP-DD",temp:"0–70 °C",power:"Passive",std:"QSFP-DD MSA",note:"8-channel parallel, 50 G PAM4 per lane"}
+  {id:"ts-dac-400g-qdd",name:"400G QSFP-DD Passive DAC",model:"TS-DAC-400G-QDD",cat:"Cables",form:"QSFP-DD DAC",img:"qsfp28-dac.jpg",reach:"Up to 3 m",wave:"Passive copper",conn:"QSFP-DD to QSFP-DD",temp:"0–70 °C",power:"Passive",std:"QSFP-DD MSA",note:"8-channel parallel, 50 G PAM4 per lane"},
+  {id:"ts-qtsa-i0a",name:"QSFP to SFP / SFP28 Adapter (QTSA)",model:"TS-QTSA-I0A / TS-QTSA-M-I0A",cat:"Adapters",form:"QSFP to SFP",img:"qtsa-adapter.jpg",reach:"10G / 25G, one duplex channel",wave:"N/A (adapter)",conn:"QSFP cage to SFP / SFP28 slot",temp:"−40–85 °C",power:"Per inserted module",std:"SFF-8665 · SFF-8432",note:"Switch-tested; datasheet available",link:"qtsa-adapter.html",datasheet:"assets/qtsa-datasheet.pdf"}
 ];
 
-const CATS = ["All","10G","25G","40G","100G","200G","400G","800G","Cables"];
+const CATS = ["All","10G","25G","40G","100G","200G","400G","800G","Cables","Adapters"];

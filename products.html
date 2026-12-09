@@ -45,6 +45,65 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://taisunop.com/products.html#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Will your optical modules work in my Cisco, Arista or Juniper switch?",
+      "acceptedAnswer": { "@type": "Answer", "text": "We code modules for the exact switch platform and port you name, including Cisco Catalyst/Nexus, Arista, Juniper, HPE/Aruba, NVIDIA (Mellanox), Extreme and more. A module being detected but the port staying down is usually a coding or firmware mismatch, not a dead part. Send us the switch model, port and target optics and we confirm the right variant in writing before quoting; samples are available for new platforms." }
+    },
+    {
+      "@type": "Question",
+      "name": "My Ubiquiti UDM Pro or UniFi gateway does not recognize third-party optics. Can you help?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Compatibility on Ubiquiti / UniFi equipment varies by device and firmware. We confirm coding against the exact model (UDM Pro, Cloud Gateway, switch model) rather than the brand name alone. Tell us the device and firmware version and we can supply a coded sample for validation before you commit to volume." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do 10GBASE-T RJ45 SFP+ modules run so hot?",
+      "acceptedAnswer": { "@type": "Answer", "text": "10GBASE-T copper modules typically draw 3-5 W because the PHY runs DSP-heavy echo and crosstalk cancellation, versus around 1 W for fiber or 1G copper modules. That heat is inherent to the standard, not a defect. We can quote lower-power chip generations and advise on checkerboard port spacing in fanless switches; fiber modules run noticeably cooler if heat is a constraint." }
+    },
+    {
+      "@type": "Question",
+      "name": "My link drops after running hot and recovers after cooling. Is the module faulty?",
+      "acceptedAnswer": { "@type": "Answer", "text": "That pattern is usually thermal protection: the module shuts down above its case-temperature limit and recovers as it cools. Check switch airflow and port spacing first. Every shipment includes lot-based test reports, and we can provide temperature curves and can replace a batch that runs unusually hot." }
+    },
+    {
+      "@type": "Question",
+      "name": "A module stopped working after a few weeks or months. What is covered?",
+      "acceptedAnswer": { "@type": "Answer", "text": "All units are tested before shipment and traceable by lot number. We offer a 30-day DOA replacement window plus a 2-year warranty, and support single-unit replacement if only one side of a pair fails. Ask for the lot test report with your quote." }
+    },
+    {
+      "@type": "Question",
+      "name": "The port keeps flapping or CRC errors keep climbing. Is the module bad?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Often the laser is fine: intermittent link flap is commonly a SerDes/EEPROM coding mismatch or a firmware whitelist change. A short clean link can work while a marginal channel flaps. Send us the switch model, firmware version and link length, and we will check coding and FEC settings and suggest an iperf3 test to isolate the cause." }
+    },
+    {
+      "@type": "Question",
+      "name": "My 10G link only negotiates at 1G, or the port does not report the link speed. Why?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Auto-negotiation depends on both ends and on the port's supported rates. Some multi-rate 10GBASE-T modules fall back to 1G unless both sides are configured correctly, and some platforms need FEC enabled (for example MikroTik CCR with 100G QSFP28). Tell us your device and target speed and we will send platform-specific setup notes." }
+    },
+    {
+      "@type": "Question",
+      "name": "SR or LR, single-mode or multimode - which module do I need?",
+      "acceptedAnswer": { "@type": "Answer", "text": "SR is short reach over multimode fiber (OM3/OM4, typically up to 300-400 m at 10G); LR is long reach over single-mode fiber (10 km and beyond). Jacket color is a quick clue: aqua/violet is multimode, yellow is single-mode. Mixing SR with LR or single-mode with multimode fiber is the most common false fault we see - send us your fiber type and distance and we will confirm the part before quoting." }
+    },
+    {
+      "@type": "Question",
+      "name": "The DAC cable seems shorter than the length I ordered. How is length measured?",
+      "acceptedAnswer": { "@type": "Answer", "text": "DAC length is the total assembly length including the metal connectors, so a 0.25 m cable leaves only a few inches of flexible section. We can state both total and usable length on the quote and show a size comparison. For longer runs or easier cable management, AOC or optics plus a patch cord is usually the better choice." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is there no DDM on RJ45 copper modules, and can I trust the readings on optical modules?",
+      "acceptedAnswer": { "@type": "Answer", "text": "RJ45 copper SFP modules do not provide DDM by design, because there is no optical power to monitor. Optical modules support DOM/DDM where the platform reads it; third-party calibration can differ from OEM by 1-2 dB, so use it for threshold alarms rather than precise link budgeting. Calibration data is available on request." }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="topbar"><div class="wrap"><span>Professional optical module supplier · Shenzhen · 10G → 800G</span><span><b>Spec-matched supply</b> · OEM / ODM welcome</span></div></div>
@@ -89,10 +148,38 @@
   <div class="note">Specifications shown are transcribed from the specification sheet set dated 20 Aug 2026. Reach figures assume the fiber type and FEC conditions stated per model. Final datasheet for a specific order is confirmed in the quotation.</div>
 </div></section>
 
+<section id="faq" class="soft"><div class="wrap">
+  <div class="sec-head"><span class="kicker">FAQ</span><h2>Common problems, answered before you order</h2><p class="sub">These are the questions buyers ask most about third-party optics — compatibility, heat, early failure, link stability and cabling. We answer them plainly, including the limits.</p></div>
+  <div class="faq-list">
+
+    <details class="faq-item"><summary>Will your optical modules work in my Cisco, Arista or Juniper switch?</summary><p>We code modules for the exact switch platform and port you name, including Cisco Catalyst/Nexus, Arista, Juniper, HPE/Aruba, NVIDIA (Mellanox), Extreme and more. A module being detected but the port staying down is usually a coding or firmware mismatch, not a dead part. Send us the switch model, port and target optics and we confirm the right variant in writing before quoting; samples are available for new platforms.</p></details>
+
+    <details class="faq-item"><summary>My Ubiquiti UDM Pro or UniFi gateway does not recognize third-party optics. Can you help?</summary><p>Compatibility on Ubiquiti / UniFi equipment varies by device and firmware. We confirm coding against the exact model (UDM Pro, Cloud Gateway, switch model) rather than the brand name alone. Tell us the device and firmware version and we can supply a coded sample for validation before you commit to volume.</p></details>
+
+    <details class="faq-item"><summary>Why do 10GBASE-T RJ45 SFP+ modules run so hot?</summary><p>10GBASE-T copper modules typically draw 3–5 W because the PHY runs DSP-heavy echo and crosstalk cancellation, versus around 1 W for fiber or 1G copper modules. That heat is inherent to the standard, not a defect. We can quote lower-power chip generations and advise on checkerboard port spacing in fanless switches; fiber modules run noticeably cooler if heat is a constraint.</p></details>
+
+    <details class="faq-item"><summary>My link drops after running hot and recovers after cooling. Is the module faulty?</summary><p>That pattern is usually thermal protection: the module shuts down above its case-temperature limit and recovers as it cools. Check switch airflow and port spacing first. Every shipment includes lot-based test reports, we can provide temperature curves, and we will replace a batch that runs unusually hot.</p></details>
+
+    <details class="faq-item"><summary>A module stopped working after a few weeks or months. What is covered?</summary><p>All units are tested before shipment and traceable by lot number. We offer a 30-day DOA replacement window plus a 2-year warranty, and support single-unit replacement if only one side of a pair fails. Ask for the lot test report with your quote.</p></details>
+
+    <details class="faq-item"><summary>The port keeps flapping or CRC errors keep climbing. Is the module bad?</summary><p>Often the laser is fine: intermittent link flap is commonly a SerDes/EEPROM coding mismatch or a firmware whitelist change. A short clean link can work while a marginal channel flaps. Send us the switch model, firmware version and link length, and we will check coding and FEC settings and suggest an iperf3 test to isolate the cause.</p></details>
+
+    <details class="faq-item"><summary>My 10G link only negotiates at 1G, or the port does not report the link speed. Why?</summary><p>Auto-negotiation depends on both ends and on the port's supported rates. Some multi-rate 10GBASE-T modules fall back to 1G unless both sides are configured correctly, and some platforms need FEC enabled (for example MikroTik CCR with 100G QSFP28). Tell us your device and target speed and we will send platform-specific setup notes.</p></details>
+
+    <details class="faq-item"><summary>SR or LR, single-mode or multimode — which module do I need?</summary><p>SR is short reach over multimode fiber (OM3/OM4, typically up to 300–400 m at 10G); LR is long reach over single-mode fiber (10 km and beyond). Jacket color is a quick clue: aqua/violet is multimode, yellow is single-mode. Mixing SR with LR or single-mode with multimode fiber is the most common false fault we see — send us your fiber type and distance and we will confirm the part before quoting.</p></details>
+
+    <details class="faq-item"><summary>The DAC cable seems shorter than the length I ordered. How is length measured?</summary><p>DAC length is the total assembly length including the metal connectors, so a 0.25 m cable leaves only a few inches of flexible section. We can state both total and usable length on the quote and show a size comparison. For longer runs or easier cable management, AOC or optics plus a patch cord is usually the better choice.</p></details>
+
+    <details class="faq-item"><summary>Why is there no DDM on RJ45 copper modules, and can I trust the readings on optical modules?</summary><p>RJ45 copper SFP modules do not provide DDM by design, because there is no optical power to monitor. Optical modules support DOM/DDM where the platform reads it; third-party calibration can differ from OEM by 1–2 dB, so use it for threshold alarms rather than precise link budgeting. Calibration data is available on request.</p></details>
+
+  </div>
+  <div class="faq-cta"><span>Still unsure about a specific switch or link? Tell us the details and we will confirm before you order.</span><a class="btn teal" href="https://wa.me/8613421318494?text=Hi%20Chan%2C%20I%20have%20a%20question%20about%20optical%20modules.%20My%20switch%20model%20is%3A" target="_blank" rel="noopener">Ask on WhatsApp →</a></div>
+</div></section>
+
 <footer><div class="wrap">
   <div><img src="assets/logo/logo-light.svg" alt="Taisun Optical"><p>Shenzhen Taisun Optical Technology Co., Ltd.<br>Professional optical module supplier · SFP to OSFP, 10G to 800G.</p></div>
   <div><h5>Products</h5><a href="products.html">Full catalog</a><a href="index.html#families">10G / 25G modules</a><a href="index.html#families">100G / 200G modules</a><a href="index.html#families">400G / 800G modules</a><a href="index.html#families">DAC &amp; AOC cables</a><a href="qtsa-adapter.html">QSFP to SFP adapter</a></div>
-  <div><h5>Resources</h5><a href="products.html#compatibility">Switch compatibility list</a><a href="use-sfp-in-qsfp-port.html">How to use SFP in a QSFP port</a></div>
+  <div><h5>Resources</h5><a href="products.html#compatibility">Switch compatibility list</a><a href="products.html#faq">FAQ / common problems</a><a href="use-sfp-in-qsfp-port.html">How to use SFP in a QSFP port</a></div>
   <div><h5>Contact</h5><a href="mailto:sales@taisunop.com">sales@taisunop.com</a><a href="https://wa.me/8613421318494" target="_blank" rel="noopener">WhatsApp +86 134 2131 8494</a><a href="contact.html">Contact details</a><a href="https://wa.me/8613421318494?text=Hi%20Chan%2C%20I%27d%20like%20a%20quote%20on%20optical%20modules.%20Could%20you%20help%20with%20pricing%3F" target="_blank" rel="noopener">Request a quote</a><span>Shenzhen, China</span></div>
   <div class="bottom" style="grid-column:1/-1">© 2026 Taisun Optical. All specifications subject to the agreed datasheet for each order.</div>
 </div></footer>

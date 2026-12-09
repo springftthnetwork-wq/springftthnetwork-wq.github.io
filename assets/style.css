@@ -87,6 +87,20 @@ h3{font-size:18px;color:var(--navy);margin-bottom:9px}
 .fam .kv{font-size:12px;color:var(--navy);background:var(--soft);border-radius:8px;padding:8px 10px}
 .fam a.more{font-size:13px;font-weight:700;color:var(--teal);margin-top:4px}
 
+/* application scenario cards */
+.scene{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden;transition:.2s}
+.scene::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--teal)}
+.scene:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#c9d8e6}
+.scene-top{display:flex;align-items:center;gap:11px}
+.scene-id{font-size:12px;font-weight:800;color:var(--teal);background:#e8f6f3;border-radius:8px;padding:5px 10px;letter-spacing:.5px}
+.scene h3{margin:0}
+.scene p{font-size:13.5px;color:var(--muted);flex:1}
+.scene-models{display:flex;flex-wrap:wrap;gap:6px}
+.scene-models span{font-size:11px;color:var(--navy);background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:4px 8px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.scene a.more{font-size:13px;font-weight:700;color:var(--teal);margin-top:2px}
+.scene-note{margin-top:22px;padding:18px 22px;background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);font-size:14px;color:var(--muted)}
+.scene-note b{color:var(--navy)}
+
 /* feature / steps */
 .feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
 .feature .ico{width:38px;height:38px;border-radius:10px;background:#e8f6f3;color:#0c7d70;display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:14px}

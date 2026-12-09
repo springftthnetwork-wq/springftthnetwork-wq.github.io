@@ -18,6 +18,12 @@ img{max-width:100%;display:block}
 .tag{display:inline-block;font-size:11px;letter-spacing:.4px;font-weight:750;padding:4px 9px;border-radius:999px;background:#e8f6f3;color:#0c7d70}
 .tag.navy{background:#eaf1f8;color:var(--navy)}
 
+/* switch compatibility list */
+.compat-list{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 24px}
+.compat-list span{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-size:13.5px;font-weight:700;color:var(--navy);box-shadow:0 2px 8px rgba(11,42,74,.03)}
+.compat-list span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--teal);flex:none}
+.compat-lead{font-size:13.5px;font-weight:700;color:var(--navy);margin-bottom:10px}
+
 /* header */
 .topbar{background:var(--navy);color:#b9cee2;font-size:12.5px}
 .topbar .wrap{height:34px;display:flex;align-items:center;justify-content:space-between}

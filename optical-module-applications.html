@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Optical Module Applications: 5G, FTTx, AI Clusters &amp; Campus Networks | Taisun Optical</title>
+<meta name="description" content="A practical guide to optical module applications: 5G fronthaul and backhaul, FTTx access, AI/data center fabric and enterprise campus networks. Learn which speeds, form factors and optics fit each link.">
+<meta name="keywords" content="optical module applications, 5G fronthaul optics, FTTx SFP BiDi, AI data center 800G, campus network transceivers, CWDM4, DR4, optical transceiver guide">
+<link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://taisunop.com/optical-module-applications.html#article",
+      "headline": "Where Optical Modules Are Used: Four Networks, Four Different Answers",
+      "description": "A practical guide to optical module applications across 5G transport, FTTx access, AI/data center fabric and enterprise campus networks, with concrete speed, reach and form-factor choices.",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "author": { "@id": "https://taisunop.com/#organization" },
+      "publisher": { "@id": "https://taisunop.com/#organization" },
+      "mainEntityOfPage": "https://taisunop.com/optical-module-applications.html",
+      "about": { "@id": "https://taisunop.com/products.html" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://taisunop.com/optical-module-applications.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://taisunop.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://taisunop.com/insights.html" },
+        { "@type": "ListItem", "position": 3, "name": "Optical module applications", "item": "https://taisunop.com/optical-module-applications.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://taisunop.com/optical-module-applications.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which optical module is most used in 5G networks?",
+          "acceptedAnswer": { "@type": "Answer", "text": "25G SFP28 modules dominate the fronthaul link between radios and DU/CU, typically LR over single-mode fiber up to 10 km. For midhaul and backhaul, 100G QSFP28 variants such as CWDM4, LR4 or DR1 are common. The exact choice depends on the fronthaul protocol, fiber availability and the switch platform." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do FTTx deployments use BiDi optics?",
+          "acceptedAnswer": { "@type": "Answer", "text": "BiDi (bidirectional) optics carry transmit and receive on a single fiber using two different wavelengths, usually 1270 nm and 1330 nm as a pair. In access networks where fiber pairs are scarce or already allocated, BiDi avoids laying new fiber. The two ends must be ordered as a matched A/B pair." }
+        },
+        {
+          "@type": "Question",
+          "name": "What optics do AI clusters use?",
+          "acceptedAnswer": { "@type": "Answer", "text": "AI and cloud fabric increasingly use 400G and 800G pluggables: QSFP-DD and OSFP form factors with SR4/SR8 for short multimode runs, DR4/DR8 for 500 m single-mode links, and LPO variants where power and cost are critical. Passive DAC cables remain standard for very short in-rack connections." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the same module for SR and LR links?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. SR is short reach over multimode fiber (OM3/OM4), while LR is long reach over single-mode fiber. They use different wavelengths and connectors. Mixing them, or pairing single-mode optics with multimode fiber, is one of the most common causes of a link that never comes up." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do third-party modules work in Cisco, Arista or Juniper switches?",
+          "acceptedAnswer": { "@type": "Answer", "text": "They can, but compatibility is coded per switch platform and sometimes per port and firmware version. A module being detected is not the same as a stable link. Send us the exact switch model, port and target optics and we confirm the right variant in writing before quoting; we do not claim universal compatibility." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you supply more than optical modules for a carrier project?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Alongside transceivers and AOC/DAC cables, we can consolidate fiber patch cords, PLC splitters, FTTH boxes and PON/OLT hardware into one quotation for carrier projects. Send your BOM and we quote the full basket with the same specification checks." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Professional optical module supplier · Shenzhen · 10G → 800G</span><span><b>Spec-matched supply</b> · OEM / ODM welcome</span></div></div>
+<header class="nav"><div class="wrap">
+  <a href="index.html" class="logo" aria-label="Taisun Optical home"><img src="assets/logo/logo.svg" alt="Taisun Optical"></a>
+  <nav class="menu" id="menu">
+    <a href="index.html#families">Applications</a>
+    <a href="index.html#capability">Why us</a>
+    <a href="qtsa-adapter.html">QSFP to SFP adapter</a>
+    <a href="products.html">Full catalog</a>
+    <a href="insights.html">Insights</a>
+    <a href="#contact" class="btn teal">Request a quote</a>
+  </nav>
+  <button class="burger" aria-label="Toggle menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<main>
+<section class="page-hero"><div class="wrap">
+  <div class="crumb"><a href="index.html">Home</a><span>›</span><a href="insights.html">Insights</a><span>›</span><span>Optical module applications</span></div>
+  <span class="eyebrow"><i></i> Application guide · Updated December 2026</span>
+  <h1>Where optical modules are used</h1>
+  <p class="lead">The same small pluggable sits in a 5G radio, an OLT, a leaf switch and a campus core — but the right part is different in each case. This guide walks through four real networks and the speeds, reaches and form factors that fit them.</p>
+  <div class="cta">
+    <a href="products.html" class="btn">Browse the catalog →</a>
+    <a href="#contact" class="btn ghost">Ask about your link</a>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><span class="kicker">Overview</span><h2>Four networks, four different answers</h2>
+    <p class="sub">Before choosing a part, identify the network you are building. The table below is a starting point — the final selection still depends on your fiber type, switch platform and link budget.</p>
+  </div>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Network</th><th>Typical reach</th><th>Common speeds</th><th>Form factors</th><th>Main constraint</th></tr></thead>
+    <tbody>
+      <tr><td>5G fronthaul / backhaul</td><td>300 m – 40 km</td><td>25G / 100G</td><td>SFP28 · QSFP28</td><td>Fiber pairs and switch coding</td></tr>
+      <tr><td>FTTx / broadband access</td><td>10 – 20 km</td><td>10G / 25G</td><td>SFP+ · SFP28</td><td>Single-fiber runs, BiDi pairing</td></tr>
+      <tr><td>AI / data center fabric</td><td>1 m – 2 km</td><td>400G / 800G</td><td>QSFP-DD · OSFP</td><td>Power, heat and port density</td></tr>
+      <tr><td>Enterprise / campus</td><td>300 m – 10 km</td><td>10G / 25G / 100G</td><td>SFP+ · SFP28 · QSFP28</td><td>Fiber type and existing infrastructure</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Reaches shown are typical values for the stated media. A published reach assumes the correct fiber grade, connector cleanliness and, where applicable, FEC. Final values are confirmed in the quotation datasheet.</p>
+</div></section>
+
+<section class="soft"><div class="wrap">
+  <div class="sec-head"><span class="kicker">01 · Carrier</span><h2>5G fronthaul and backhaul</h2>
+    <p class="sub">A 5G radio site generates traffic that has to travel to a distributed unit, then a centralized unit, then the core. Each leg has a different distance and a different optics choice.</p>
+  </div>
+  <div class="grid g2">
+    <article class="scene">
+      <div class="scene-top"><span class="scene-id">F1</span><span class="tag navy">Fronthaul</span></div>
+      <h3>Radio to DU</h3>
+      <p>Usually a short single-mode run of a few kilometres. 25G SFP28 is the workhorse here, with 10 km LR the common default. Where fiber pairs are limited, CWDM or BiDi variants reduce the physical plant needed.</p>
+      <div class="scene-models"><span>TS-SFP-25G-LR</span><span>TS-SFP-25G-SR</span></div>
+    </article>
+    <article class="scene">
+      <div class="scene-top"><span class="scene-id">F2</span><span class="tag navy">Midhaul / backhaul</span></div>
+      <h3>DU to CU and core</h3>
+      <p>Aggregated traffic moves up to 100G. QSFP28 CWDM4 and LR4 cover 10 km over single-mode fiber; DR1 handles 500 m in denser sites; ER4 and ZR4 serve longer transport links.</p>
+      <div class="scene-models"><span>TS-Q28-100G-CWDM4</span><span>TS-Q28-100G-LR4</span><span>TS-Q28-100G-ER4</span></div>
+    </article>
+  </div>
+  <p class="note"><b>What goes wrong:</b> a module that is detected but never links is often a coding or firmware issue, not a dead optic. Switch platforms differ in which EEPROM vendor fields they accept. Give us the switch model and port and we confirm the coding before shipment.</p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><span class="kicker">02 · Carrier</span><h2>FTTx and broadband access</h2>
+    <p class="sub">In access networks the constraint is rarely bandwidth — it is fiber. Splitters, limited ducts and existing single-fiber runs shape the choice far more than raw speed does.</p>
+  </div>
+  <div class="grid g2">
+    <article class="scene">
+      <div class="scene-top"><span class="scene-id">A1</span><span class="tag navy">Single fiber</span></div>
+      <h3>BiDi for scarce fiber</h3>
+      <p>BiDi optics send and receive on one fiber using a 1270 / 1330 nm pair, so an existing single strand can carry a full duplex link. They must be ordered as a matched A/B pair — installing two A ends is a common and avoidable error.</p>
+      <div class="scene-models"><span>TS-SFP-10G-BD20</span></div>
+    </article>
+    <article class="scene">
+      <div class="scene-top"><span class="scene-id">A2</span><span class="tag navy">OLT uplink</span></div>
+      <h3>Long-reach SFP+</h3>
+      <p>For OLT uplinks and residential aggregation, 10G LR reaches 20 km on standard single-mode fiber. 25G LR is used where the upstream is being upgraded. Connector polish and cleanliness matter more here than in any other scene.</p>
+      <div class="scene-models"><span>TS-SFP-10G-LR</span><span>TS-SFP-25G-LR</span></div>
+    </article>
+  </div>
+  <p class="note"><b>What to check:</b> confirm whether the plant is APC (green) or UPC (blue), the fiber type, and the required reach. An APC-to-UPC mismatch or a contaminated end face will cause loss and intermittent links regardless of module quality.</p>
+</div></section>
+
+<section class="soft"><div class="wrap">
+  <div class="sec-head"><span class="kicker">03 · Data center</span><h2>AI clusters and cloud fabric</h2>
+    <p class="sub">Here the problem is density and power. Thousands of links in a finite rack space turn every watt into a thermal and reliability question, so reach and form factor are chosen together.</p>
+  </div>
+  <div class="grid g2">
+    <article class="scene">
+      <div class="scene-top"><span class="scene-id">D1</span><span class="tag navy">In-rack / short</span></div>
+      <h3>DAC and multimode</h3>
+      <p>For connections of a few metres, passive DAC is the lowest-power option. Beyond that, SR4 and SR8 optics over OM4/OM5 fiber carry 400G and 800G up to about 100 m. Cable bulk and airflow are real design constraints at this density.</p>
+      <div class="scene-models"><span>TS-DAC-400G-QDD</span><span>TS-QDD-400G-SR4</span></div>
+    </article>
+    <article class="scene">
+      <div class="scene-top"><span class="scene-id">D2</span><span class="tag navy">Spine / long</span></div>
+      <h3>400G and 800G single-mode</h3>
+      <p>DR4 and DR8 cover 500 m on single-mode fiber with standard FEC, using MPO-12 connectors. Where power is the limiting factor, LPO removes the DSP from the module and cuts consumption substantially.</p>
+      <div class="scene-models"><span>TS-QDD-400G-DR4</span><span>TS-OSFP-800G-DR8</span><span>TS-QDD-800G-SR8-LPO</span></div>
+    </article>
+  </div>
+  <p class="note"><b>What goes wrong:</b> high-speed optics run hot, and a link that drops after warm-up then recovers after cooling is usually in thermal protection. Check switch airflow and adjacent-port spacing before assuming the module is faulty. We provide lot test reports and can supply temperature curves.</p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><span class="kicker">04 · Enterprise</span><h2>Enterprise and campus networks</h2>
+    <p class="sub">Campus upgrades usually have to live with what is already in the building. The right optic is the one that matches installed fiber, not the one with the highest specification on paper.</p>
+  </div>
+  <div class="grid g2">
+    <article class="scene">
+      <div class="scene-top"><span class="scene-id">E1</span><span class="tag navy">Access</span></div>
+      <h3>10G and 25G to the desk</h3>
+      <p>SR over OM3/OM4 handles 300 m and 100 m respectively; LR covers 20 km over single-mode fiber. Before ordering, verify the installed fiber color: aqua or violet indicates multimode, yellow indicates single-mode.</p>
+      <div class="scene-models"><span>TS-SFP-10G-SR</span><span>TS-SFP-25G-SR</span><span>TS-SFP-10G-LR</span></div>
+    </article>
+    <article class="scene">
+      <div class="scene-top"><span class="scene-id">E2</span><span class="tag navy">Core / storage</span></div>
+      <h3>100G aggregation</h3>
+      <p>QSFP28 CWDM4 and LR4 carry 10 km over single-mode fiber for campus cores, storage arrays and private cloud uplinks. OEM labeling and custom part numbers are available if you resell under your own brand.</p>
+      <div class="scene-models"><span>TS-Q28-100G-CWDM4</span><span>TS-Q28-100G-LR4</span></div>
+    </article>
+  </div>
+  <p class="note"><b>Most common mistake:</b> treating SR as a single-mode part, or pairing a 1310 nm LR optic with an orange multimode patch cord. Both produce a link that never comes up. Send us the fiber type and distance and we will confirm the part before quoting.</p>
+</div></section>
+
+<section class="soft"><div class="wrap">
+  <div class="sec-head"><span class="kicker">Checklist</span><h2>What to confirm on every link</h2>
+    <p class="sub">Whatever the scene, these six checks prevent the majority of ordering and deployment problems.</p>
+  </div>
+  <div class="grid g3">
+    <div class="feature"><div class="ico">01</div><h3>Speed and form factor</h3><p>A 10G SFP+ will not work in a 1G SFP port, and QSFP28 is not interchangeable with QSFP-DD. Confirm the host port first.</p></div>
+    <div class="feature"><div class="ico">02</div><h3>Reach and fiber type</h3><p>Match SR to multimode and LR/DR to single-mode. Add attenuation if a long-reach optic is used on a short link.</p></div>
+    <div class="feature"><div class="ico">03</div><h3>Switch platform coding</h3><p>Compatibility is confirmed per switch model and firmware, not by form factor alone. Tell us the exact platform.</p></div>
+    <div class="feature"><div class="ico">04</div><h3>DDM expectations</h3><p>Optical modules expose DOM where the platform reads it; RJ45 copper modules do not. Third-party calibration is for threshold alarms, not precision link budgeting.</p></div>
+    <div class="feature"><div class="ico">05</div><h3>Thermal conditions</h3><p>High-power 10GBASE-T and 400G/800G modules need airflow. Check fanless switches and dense port layouts carefully.</p></div>
+    <div class="feature"><div class="ico">06</div><h3>Test documentation</h3><p>Every lot ships with test data: TX power, RX sensitivity and link verification, ready for your QA file.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><span class="kicker">Beyond optics</span><h2>One basket for carrier projects</h2>
+    <p class="sub">Operators rarely buy optics in isolation. A deployment also needs the passive hardware around the link, and sourcing those items separately costs time and creates compatibility gaps.</p>
+  </div>
+  <div class="scene-note"><b>We can consolidate the full list.</b> Alongside transceivers and AOC/DAC cables, we source fiber patch cords, PLC splitters, FTTH boxes and PON/OLT hardware for carrier projects, quoted together with the same specification checks. Send your BOM and we will confirm what can be matched and what needs a separate quote.</div>
+</div></section>
+
+<section class="soft"><div class="wrap">
+  <div class="sec-head"><span class="kicker">FAQ</span><h2>Frequently asked questions</h2></div>
+  <div class="grid g2">
+    <div class="feature"><h3>Which optical module is most used in 5G?</h3><p>25G SFP28 for fronthaul, with 100G QSFP28 variants for midhaul and backhaul. The exact part depends on distance, fiber and switch platform.</p></div>
+    <div class="feature"><h3>Why use BiDi in FTTx?</h3><p>BiDi carries two directions on one fiber at 1270/1330 nm, avoiding new fiber runs. Order the two ends as a matched A/B pair.</p></div>
+    <div class="feature"><h3>What do AI clusters use?</h3><p>400G and 800G QSFP-DD/OSFP modules — SR4/SR8 for short runs, DR4/DR8 for 500 m, LPO for lower power, and DAC in-rack.</p></div>
+    <div class="feature"><h3>Can one module serve SR and LR links?</h3><p>No. SR is multimode short reach; LR is single-mode long reach. They use different wavelengths and cannot be interchanged.</p></div>
+    <div class="feature"><h3>Will third-party modules work in my switch?</h3><p>Usually yes, if coded for the exact platform and port. We confirm compatibility in writing before quoting rather than claiming universal support.</p></div>
+    <div class="feature"><h3>Can you quote other carrier hardware too?</h3><p>Yes. Patch cords, PLC splitters, FTTH boxes and PON/OLT hardware can be consolidated into one quotation with the optics.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="cta-band">
+  <div><h2>Tell us the scene and the link parameters</h2><p>Send the network type, speed, reach, fiber type and switch platform. We will confirm the exact module variant, test report format and whether other items in your BOM can be quoted together.</p></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap">
+    <a class="btn" href="mailto:sales@taisunop.com?subject=Optical%20module%20application%20question">Email sales@taisunop.com</a>
+    <a class="btn ghost" href="https://wa.me/8613421318494" target="_blank" rel="noopener">WhatsApp Chan</a>
+  </div>
+</div></div></section>
+
+<section><div class="wrap">
+  <div class="post-nav">
+    <a href="insights.html"><small>← All articles</small><b>Back to Insights</b></a>
+    <a class="pn-right" href="use-sfp-in-qsfp-port.html"><small>Next article →</small><b>How to use an SFP module in a QSFP port</b></a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><img src="assets/logo/logo-light.svg" alt="Taisun Optical"><p>Shenzhen Taisun Optical Technology Co., Ltd.<br>Professional optical module supplier · SFP to OSFP, 10G to 800G.</p></div>
+  <div><h5>Products</h5><a href="products.html">Full catalog</a><a href="index.html#families">Applications</a><a href="qtsa-adapter.html">QSFP to SFP adapter</a><a href="products.html">DAC &amp; AOC cables</a></div>
+  <div><h5>Resources</h5><a href="insights.html">Insights / all articles</a><a href="optical-module-applications.html">Optical module applications</a><a href="products.html#compatibility">Switch compatibility list</a><a href="products.html#faq">FAQ / common problems</a><a href="use-sfp-in-qsfp-port.html">How to use SFP in a QSFP port</a></div>
+  <div><h5>Contact</h5><a href="mailto:sales@taisunop.com">sales@taisunop.com</a><a href="https://wa.me/8613421318494" target="_blank" rel="noopener">WhatsApp +86 134 2131 8494</a><a href="contact.html">Contact details</a><span>Shenzhen, China</span></div>
+  <div class="bottom" style="grid-column:1/-1">© 2026 Taisun Optical. All specifications subject to the agreed datasheet for each order.</div>
+</div></footer>
+</body>
+</html>

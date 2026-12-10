@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact Taisun Optical | Professional Optical Module Supplier — Shenzhen</title>
 <meta name="description" content="Contact Shenzhen Taisun Optical Technology Co., Ltd., a professional optical module supplier, for 10G-800G transceivers, AOC/DAC cables, OEM labeling and lot test reports.">
+<link rel="canonical" href="https://taisunop.com/contact.html">
 <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
 <link rel="stylesheet" href="assets/style.css">
 <script type="application/ld+json">
@@ -74,7 +75,12 @@
 
     <div class="rfq-form">
       <h3 style="margin-top:0">Tell us the link, we will match the module.</h3>
-      <form id="rfq" onsubmit="return sendRfq(event)">
+      <form id="rfq" action="https://formsubmit.co/sales@taisunop.com" method="POST">
+        <input type="hidden" name="_subject" value="Optical module quotation request - Taisun Optical">
+        <input type="hidden" name="_next" value="https://taisunop.com/thanks.html">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
         <div class="form-grid">
           <label>Your name *<input type="text" name="name" required autocomplete="name"></label>
           <label>Company<input type="text" name="company" autocomplete="organization"></label>
@@ -125,34 +131,5 @@
   <div class="bottom" style="grid-column:1/-1">© 2026 Taisun Optical. All specifications subject to the agreed datasheet for each order.</div>
 </div></footer>
 
-<script>
-function sendRfq(e){
-  e.preventDefault();
-  const f=e.target;
-  const v=n=>(f.elements[n]&&f.elements[n].value||'').trim();
-  const subject='Quotation request - '+(v('model')||'optical module');
-  const body=[
-    'Hello,',
-    '',
-    'Please quote the following:',
-    '',
-    'Name: '+v('name'),
-    'Company: '+v('company'),
-    'Email: '+v('email'),
-    'Switch/platform: '+v('platform'),
-    'Model: '+v('model'),
-    'Quantity: '+v('qty'),
-    'Required reach: '+v('reach'),
-    'Label: '+v('label'),
-    '',
-    'Message:',
-    v('message'),
-    '',
-    'Thank you.'
-  ].join('\n');
-  window.location.href='mailto:sales@taisunop.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
-  return false;
-}
-</script>
 </body>
 </html>

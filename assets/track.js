@@ -30,17 +30,15 @@ var GA_MEASUREMENT_ID = 'G-960H6R384M';
     Array.prototype.forEach.call(document.querySelectorAll('form'), function (form) {
       form.addEventListener('submit', function () {
         var id = form.id || 'unnamed_form';
-        trackEvent('generate_lead', {
+        trackEvent('rfq_submit', {
           event_category: 'rfq',
           event_label: id
         });
         /* Visual feedback only - native form POST still handles delivery */
-        if (id === 'qtsaForm') {
-          var btn = document.getElementById('qtsaSubmit');
-          if (btn) {
-            btn.disabled = true;
-            btn.textContent = 'Sending...';
-          }
+        var btn = form.querySelector('button[type="submit"]');
+        if (btn) {
+          btn.disabled = true;
+          btn.textContent = 'Sending...';
         }
       });
     });
@@ -78,5 +76,12 @@ var GA_MEASUREMENT_ID = 'G-960H6R384M';
         });
       });
     });
+    /* 5. Thank-you page = a completed RFQ submission (counted once, not on button click) */
+    if ((location.pathname || '').replace(/\/+$/, '') === '/thanks.html') {
+      trackEvent('generate_lead', {
+        event_category: 'rfq',
+        event_label: 'form_submit_thanks'
+      });
+    }
   });
 })();

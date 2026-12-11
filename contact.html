@@ -81,17 +81,13 @@
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <input type="hidden" name="_replyto" value="">
         <div class="form-grid">
           <label>Your name *<input type="text" name="name" required autocomplete="name"></label>
-          <label>Company<input type="text" name="company" autocomplete="organization"></label>
-          <label>Email *<input type="email" name="email" required autocomplete="email"></label>
-          <label>Switch / platform<input type="text" name="platform" placeholder="e.g. Cisco, Arista, HPE"></label>
-          <label>Model (if known)<input type="text" name="model" placeholder="e.g. TS-Q28-100G-CWDM4"></label>
-          <label>Quantity<input type="text" name="qty" placeholder="e.g. 20 pcs"></label>
-          <label>Required reach<input type="text" name="reach" placeholder="e.g. 10 km SMF"></label>
-          <label>Label requirement<select name="label"><option>Neutral</option><option>OEM / ODM</option><option>No preference</option></select></label>
+          <label>Work email *<input type="email" name="email" id="rfq-email" required autocomplete="email"></label>
         </div>
-        <label class="full">Message<textarea name="message" rows="3" placeholder="Fiber type, connector, temperature range, labeling requirement..."></textarea></label>
+        <label class="full">Model / switch platform (if known)<input type="text" name="model" placeholder="e.g. TS-Q28-100G-CWDM4, or your switch model"></label>
+        <label class="full">What do you need?<textarea name="message" rows="4" placeholder="A few lines is enough — quantity, reach, connector, labeling, or just tell us the link you need to build."></textarea></label>
         <div class="form-foot">
           <button class="btn teal" type="submit">Send quotation request</button>
           <span>Or email <a href="mailto:sales@taisunop.com">sales@taisunop.com</a> directly.</span>

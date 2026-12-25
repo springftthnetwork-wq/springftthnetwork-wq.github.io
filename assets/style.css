@@ -252,3 +252,14 @@ details th{background:var(--soft);color:var(--navy)}
   footer .wrap{grid-template-columns:1fr}
   .logo img{width:180px}
 }
+
+/* Mega menu */
+.has-mega{position:relative}
+.has-mega>a{font-size:14.5px;font-weight:600;color:#33475c}
+.mega{display:none;position:absolute;top:100%;left:50%;transform:translateX(-30%);width:min(920px,92vw);background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 60px rgba(10,40,60,.16);padding:24px;grid-template-columns:repeat(4,1fr);gap:22px;z-index:60}
+.has-mega:hover .mega,.has-mega:focus-within .mega{display:grid}
+.mega h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin:0 0 10px}
+.mega a{display:block;font-size:13.5px;font-weight:500;color:#33475c;padding:4px 0}
+.mega a:hover{color:var(--teal)}
+.mega img{width:100%;height:64px;object-fit:cover;border-radius:8px;margin-bottom:10px}
+@media(max-width:900px){.mega{position:static;transform:none;width:100%;box-shadow:none;border:none;padding:8px 0;grid-template-columns:1fr 1fr}.has-mega:hover .mega{display:grid}.mega img{display:none}}

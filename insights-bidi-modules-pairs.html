@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BiDi Modules Must Be Ordered in Pairs: A/B and U/D Explained | Taisun Optical</title>
+<meta name="description" content="Why BiDi SFP modules must be ordered as matched A/B (U/D) pairs, how single-fiber WDM wavelengths work at 1G, 10G and 25G, and the symptoms of installing two of the same side.">
+<meta name="keywords" content="BiDi module pair, A/B BiDi, U/D BiDi, single fiber SFP, BiDi wavelength 1270 1330, bidirectional transceiver">
+<link rel="canonical" href="https://taisunop.com/insights-bidi-modules-pairs.html">
+<link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+.article{max-width:820px}
+.article p{font-size:16px;line-height:1.75;color:#33475c;margin:0 0 18px}
+.article h2{font-size:25px;margin:38px 0 14px;color:var(--navy)}
+.article ul{margin:0 0 18px;padding-left:22px}
+.article li{font-size:16px;line-height:1.7;color:#33475c;margin-bottom:8px}
+.article .answer{background:#e8f6f3;border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:20px 24px;margin-bottom:28px}
+.article .answer p{margin:0;font-size:16.5px}
+.article .tbl-wrap{margin:8px 0 24px}
+.article a{color:var(--teal);font-weight:650}
+.article .meta{font-size:13px;color:var(--muted);margin-bottom:26px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "BiDi Modules Must Be Ordered in Pairs: A/B and U/D Explained",
+      "description": "Why BiDi SFP modules must be ordered as matched A/B (U/D) pairs, how single-fiber WDM wavelengths work at 1G, 10G and 25G, and the symptoms of installing two of the same side.",
+      "url": "https://taisunop.com/insights-bidi-modules-pairs.html",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "inLanguage": "en",
+      "image": "https://taisunop.com/assets/images/sfp-10g-bidi.jpg",
+      "author": {
+        "@type": "Organization",
+        "name": "Taisun Optical",
+        "url": "https://taisunop.com/"
+      },
+      "publisher": {
+        "@id": "https://taisunop.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do BiDi modules have to be used in pairs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The two ends transmit on opposite wavelengths — for example one end sends 1270nm and receives 1330nm, the other sends 1330nm and receives 1270nm. Two identical ends cannot link because neither receiver gets the wavelength it is filtered for."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do A/B and U/D mean on BiDi modules?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They are two labelling conventions for the same thing: which wavelength that end transmits. A pairs with B, U pairs with D. The reliable check is the wavelength printed on the label — TX1270/RX1330 at one end needs TX1330/RX1270 at the other."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I install two A-side BiDi modules?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The link stays down. DOM will show transmit power at both ends but receive power near zero, because each receiver only passes the opposite wavelength and nobody is sending it. Check both labels before suspecting the fiber."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I mix BiDi modules from different brands?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often yes, provided speed, reach rating and the wavelength pair match exactly, and each end is coded for its switch. Read wavelengths rather than letters, since A/B and U/D naming is not consistent across vendors."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What connector does a BiDi module use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A single LC connector, because both directions share one fiber strand. That halves fiber usage compared with duplex modules, which is the main reason to choose BiDi on leased or congested fiber."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://taisunop.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Insights",
+          "item": "https://taisunop.com/insights.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "BiDi modules in pairs",
+          "item": "https://taisunop.com/insights-bidi-modules-pairs.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script src="assets/track.js" defer></script>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Professional optical module supplier · Shenzhen · 10G → 800G</span><span><b>Spec-matched supply</b> · OEM / ODM welcome</span></div></div>
+<header class="nav"><div class="wrap">
+  <a href="index.html" class="logo" aria-label="Taisun Optical home"><img src="assets/logo/logo.svg" alt="Taisun Optical"></a>
+  <nav class="menu" id="menu">
+    <div class="has-mega"><a href="products.html">Products ▾</a><div class="mega">
+<div><img src="assets/images/sfp-10g-lr.jpg" alt="1G and 10G SFP"><h4>1G / 10G</h4><a href="ts-sfp-1g.html">1.25G SFP 20–80km &amp; BiDi</a><a href="ts-sfp-10g-sr.html">10G SFP+ SR</a><a href="ts-sfp-10g-lr.html">10G SFP+ LR 20km</a><a href="ts-sfp-10g-bidi20.html">10G BiDi 20km</a><a href="rj45-copper-sfp.html">RJ45 Copper 1G/10G</a></div>
+<div><img src="assets/images/sfp-25g-sr.jpg" alt="25G and 40G"><h4>25G / 40G</h4><a href="ts-sfp-25g-sr.html">25G SFP28 SR</a><a href="ts-sfp-25g-lr.html">25G SFP28 LR</a><a href="ts-sfp-25g-bidi.html">25G BiDi 10–80km</a><a href="qtsa-adapter.html">QSFP to SFP+ Adapter</a></div>
+<div><img src="assets/images/qsfp28-100g-sr4.jpg" alt="100G QSFP28"><h4>100G</h4><a href="ts-qsfp28-100g-sr4.html">100G SR4</a><a href="ts-qsfp28-100g-cwdm4.html">100G CWDM4 2km</a><a href="ts-qsfp28-100g-lr4.html">100G LR4 10km</a><a href="ts-qsfp28-100g-bidi.html">100G BiDi 100m–80km</a></div>
+<div><img src="assets/images/qsfp28-aoc.jpg" alt="DAC and AOC cables"><h4>Cables &amp; Catalog</h4><a href="dac-direct-attach-cables.html">DAC 10G–100G</a><a href="aoc-active-optical-cables.html">AOC 10G–100G</a><a href="products.html">Full Catalog 10G–800G</a><a href="products.html#compatibility">Compatibility</a></div>
+</div></div>
+    <a href="products.html#compatibility">Compatibility</a>
+    <a href="distributors.html">For Distributors</a>
+    <a href="quality.html">Quality</a>
+    <a href="insights.html">Insights</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="btn teal">Request a quote</a>
+    </nav>
+  <button class="burger" aria-label="Toggle menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<main>
+<section class="page-hero"><div class="wrap">
+  <div class="crumb"><a href="index.html">Home</a><span>›</span><a href="insights.html">Insights</a><span>›</span><span>BiDi modules in pairs</span></div>
+  <span class="eyebrow"><i></i> Application note · BiDi optics</span>
+  <h1>BiDi Modules Must Be Ordered in Pairs: A/B and U/D Explained</h1>
+</div></section>
+
+<section><div class="wrap"><article class="article">
+<p class="meta">Taisun Optical · 28 December 2026 · Application note</p>
+
+<div class="answer"><p>BiDi modules must be ordered as a matched pair because the two ends are not identical: one end transmits on wavelength A and receives on wavelength B, and the other end does the exact opposite. Put two of the same end on a link and each receiver is listening for a wavelength nobody is sending — the link stays down no matter how good the fiber is. When you order, you need one A-side (sometimes labelled U) and one B-side (D) for every link.</p></div>
+
+<p>This is probably the single most common ordering mistake we see with BiDi. A buyer orders twenty pieces of a 10G BiDi module, all the same part number, because that is how duplex modules work. The install crew plugs them in, gets no link light anywhere, and starts suspecting the fiber. The fiber is fine. They have twenty transmitters shouting on 1270nm and twenty receivers waiting for 1330nm that never comes.</p>
+
+<h2>How does a BiDi module work on one fiber?</h2>
+<p>A normal duplex module uses two fibers: one to send, one to receive. A BiDi (bidirectional) module puts both directions on a single fiber by using two different wavelengths, separated inside the module by a WDM filter. One end transmits at, say, 1270nm and receives at 1330nm. The far end transmits at 1330nm and receives at 1270nm. They pass each other on the same strand without interfering, and the connector is a single LC instead of a duplex pair.</p>
+<p>That is the appeal: half the fiber count. On a leased strand or a congested duct, that can be the difference between a link that happens and a civil-works project.</p>
+
+<h2>What do A/B and U/D mean on the label?</h2>
+<p>They are two naming habits for the same thing — which wavelength this end transmits. Different vendors picked different letters, which causes its own confusion when spares from two suppliers end up in the same drawer.</p>
+<div class="tbl-wrap"><table>
+<tr><th>Module type</th><th>A-side / U transmits → receives</th><th>B-side / D transmits → receives</th></tr>
+<tr><td>1.25G BiDi 20km</td><td>1310nm → 1490nm</td><td>1490nm → 1310nm</td></tr>
+<tr><td>10G BiDi 20km</td><td>1270nm → 1330nm</td><td>1330nm → 1270nm</td></tr>
+<tr><td>25G BiDi 10–40km</td><td>1270nm → 1330nm</td><td>1330nm → 1270nm</td></tr>
+</table></div>
+<p>The letters themselves do not matter. What matters is that the two ends are opposite. My advice: ignore the letter, read the wavelengths printed on the label. If one end says TX1270/RX1330, the other end must say TX1330/RX1270. That check works across every brand, including ours — see the <a href="ts-sfp-10g-bidi20.html">10G BiDi 20km</a>, <a href="ts-sfp-25g-bidi.html">25G BiDi</a> and <a href="ts-sfp-1g.html">1.25G SFP BiDi</a> pages for the exact pairs.</p>
+
+<h2>What happens if you install two of the same side?</h2>
+<p>No link, and the symptoms can mislead you. DOM readings will show transmit power leaving each end, but receive power at or near zero — because the receiver's filter only passes the opposite wavelength, and nobody is sending it. People then clean connectors, swap patch leads, and re-terminate fiber that was never broken. Before touching the cabling, read both labels. It takes thirty seconds and it is the cause more often than anyone likes to admit.</p>
+<p>Same logic for spares: a spare is only a spare for one end. Stock them as pairs, or label the drawer by side. A single A-side spare is useless at 2 a.m. when the B-side has failed.</p>
+
+<h2>How should you order BiDi modules?</h2>
+<ul>
+<li><strong>Order in pairs, per link:</strong> one A/U and one B/D, same speed, same reach rating. A 20km A-side does not pair with a 40km B-side just because the wavelengths match — the power budgets differ.</li>
+<li><strong>Match the reach to the real distance</strong> with some headroom for splices and connectors. BiDi links are still optical budgets; single-fiber does not mean forgiving.</li>
+<li><strong>Confirm coding per end</strong>, same as any module — each end is coded for the switch it plugs into, which may be two different brands.</li>
+<li><strong>Ask for the pair to be labelled as a pair.</strong> We mark A and B on the label and pack them together, so the install crew does not have to decode wavelengths on a ladder.</li>
+</ul>
+<p>If you tell us the distance and the switches at both ends, we will quote the correct pair rather than a quantity of one part number — <a href="contact.html">send the link details</a> and we will confirm before quoting. Samples start from 1 pc (a pair, in this case), each shipment includes a batch test report, and the modules carry a 2-year warranty. It is a small detail, but getting A and B right is the difference between a link that lights up first try and a return shipment.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq-list">
+    <details class="faq-item"><summary>Do BiDi modules have to be used in pairs?</summary><p>Yes. The two ends transmit on opposite wavelengths — for example one end sends 1270nm and receives 1330nm, the other sends 1330nm and receives 1270nm. Two identical ends cannot link because neither receiver gets the wavelength it is filtered for.</p></details>
+    <details class="faq-item"><summary>What do A/B and U/D mean on BiDi modules?</summary><p>They are two labelling conventions for the same thing: which wavelength that end transmits. A pairs with B, U pairs with D. The reliable check is the wavelength printed on the label — TX1270/RX1330 at one end needs TX1330/RX1270 at the other.</p></details>
+    <details class="faq-item"><summary>What happens if I install two A-side BiDi modules?</summary><p>The link stays down. DOM will show transmit power at both ends but receive power near zero, because each receiver only passes the opposite wavelength and nobody is sending it. Check both labels before suspecting the fiber.</p></details>
+    <details class="faq-item"><summary>Can I mix BiDi modules from different brands?</summary><p>Often yes, provided speed, reach rating and the wavelength pair match exactly, and each end is coded for its switch. Read wavelengths rather than letters, since A/B and U/D naming is not consistent across vendors.</p></details>
+    <details class="faq-item"><summary>What connector does a BiDi module use?</summary><p>A single LC connector, because both directions share one fiber strand. That halves fiber usage compared with duplex modules, which is the main reason to choose BiDi on leased or congested fiber.</p></details>
+</div>
+</article></div></section>
+
+<section id="contact"><div class="wrap"><div class="cta-band">
+  <div><h2>Not sure which part fits your link?</h2><p>Send us the switch model, fiber type and distance. We will confirm the right module and coding before quoting — samples start from 1 pc, with a batch test report and 2-year warranty.</p></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap">
+    <a class="btn" href="contact.html">Request a quote</a>
+    <a class="btn ghost" href="https://wa.me/8613421318494" target="_blank" rel="noopener" style="color:#04252b!important;background:var(--teal-2);border-color:var(--teal-2)">WhatsApp +86 134 2131 8494</a>
+  </div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><img src="assets/logo/logo-light.svg" alt="Taisun Optical"><p>Shenzhen Taisun Optical Technology Co., Ltd.<br>Professional optical module supplier · SFP to OSFP, 10G to 800G.</p></div>
+  <div><h5>Products</h5><a href="products.html">Full catalog</a><a href="qtsa-adapter.html">QSFP to SFP adapter</a><a href="products.html">10G / 25G modules</a><a href="products.html">400G / 800G modules</a></div>
+  <div><h5>Resources</h5><a href="distributors.html">For Distributors</a><a href="about.html">About</a><a href="quality.html">Quality &amp; Testing</a><a href="insights.html">Insights / all articles</a><a href="optical-module-applications.html">Optical module applications</a><a href="products.html#compatibility">Switch compatibility list</a><a href="products.html#faq">FAQ / common problems</a><a href="use-sfp-in-qsfp-port.html">How to use SFP in a QSFP port</a></div>
+  <div><h5>Contact</h5><a href="mailto:sales@taisunop.com">sales@taisunop.com</a><a href="https://wa.me/8613421318494" target="_blank" rel="noopener">WhatsApp +86 134 2131 8494</a><a href="contact.html">Contact details</a><span>Shenzhen, China</span></div>
+  <div class="bottom" style="grid-column:1/-1">© 2026 Taisun Optical. All specifications subject to the agreed datasheet for each order.</div>
+</div></footer>
+</body>
+</html>

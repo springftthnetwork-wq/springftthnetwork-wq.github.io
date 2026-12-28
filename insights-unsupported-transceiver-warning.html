@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unsupported Transceiver Warning: What It Means and How to Avoid It | Taisun Optical</title>
+<meta name="description" content="What the unsupported transceiver warning really means, why switches reject uncoded SFP/QSFP modules, and how correct EEPROM coding for Cisco, Arista or Juniper avoids it.">
+<meta name="keywords" content="unsupported transceiver, transceiver not supported, SFP coding, coded compatible module, Cisco SFP+ compatibility, EEPROM vendor ID">
+<link rel="canonical" href="https://taisunop.com/insights-unsupported-transceiver-warning.html">
+<link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+.article{max-width:820px}
+.article p{font-size:16px;line-height:1.75;color:#33475c;margin:0 0 18px}
+.article h2{font-size:25px;margin:38px 0 14px;color:var(--navy)}
+.article ul{margin:0 0 18px;padding-left:22px}
+.article li{font-size:16px;line-height:1.7;color:#33475c;margin-bottom:8px}
+.article .answer{background:#e8f6f3;border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:20px 24px;margin-bottom:28px}
+.article .answer p{margin:0;font-size:16.5px}
+.article .tbl-wrap{margin:8px 0 24px}
+.article a{color:var(--teal);font-weight:650}
+.article .meta{font-size:13px;color:var(--muted);margin-bottom:26px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Unsupported Transceiver Warning: What It Means and How to Avoid It",
+      "description": "What the unsupported transceiver warning really means, why switches reject uncoded SFP/QSFP modules, and how correct EEPROM coding for Cisco, Arista or Juniper avoids it.",
+      "url": "https://taisunop.com/insights-unsupported-transceiver-warning.html",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "inLanguage": "en",
+      "image": "https://taisunop.com/assets/images/sfp-10g-lr.jpg",
+      "author": {
+        "@type": "Organization",
+        "name": "Taisun Optical",
+        "url": "https://taisunop.com/"
+      },
+      "publisher": {
+        "@id": "https://taisunop.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does \"unsupported transceiver\" mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The switch read the module's EEPROM identity card and did not recognise the vendor ID, so it flags the module as unsupported. It is an identity check, not a measurement of the optical signal — the laser and receiver are usually working normally."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will an unsupported transceiver still pass traffic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often yes: many switches log the warning and run the link. But some platforms, notably many Cisco models, error-disable the port until you fit a correctly coded module or enable a workaround command."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I fix an unsupported transceiver warning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The reliable fix is a module coded for your exact switch platform, so the EEPROM vendor ID matches what the switch accepts. On Cisco there is also a service unsupported-transceiver command, but it can affect vendor support on that port."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a coded third-party module the same as the original brand module?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Coding makes the switch recognise and accept the module, with correct DOM readings, but it remains a compatible third-party part — it does not carry the switch vendor's brand or their support coverage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can one module be coded for several switch brands at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Generally no; the EEPROM holds one identity. If you run Cisco at one end and Juniper at the other, order each end coded for its own switch and keep the batches labelled separately."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://taisunop.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Insights",
+          "item": "https://taisunop.com/insights.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Unsupported transceiver warning",
+          "item": "https://taisunop.com/insights-unsupported-transceiver-warning.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script src="assets/track.js" defer></script>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Professional optical module supplier · Shenzhen · 10G → 800G</span><span><b>Spec-matched supply</b> · OEM / ODM welcome</span></div></div>
+<header class="nav"><div class="wrap">
+  <a href="index.html" class="logo" aria-label="Taisun Optical home"><img src="assets/logo/logo.svg" alt="Taisun Optical"></a>
+  <nav class="menu" id="menu">
+    <div class="has-mega"><a href="products.html">Products ▾</a><div class="mega">
+<div><img src="assets/images/sfp-10g-lr.jpg" alt="1G and 10G SFP"><h4>1G / 10G</h4><a href="ts-sfp-1g.html">1.25G SFP 20–80km &amp; BiDi</a><a href="ts-sfp-10g-sr.html">10G SFP+ SR</a><a href="ts-sfp-10g-lr.html">10G SFP+ LR 20km</a><a href="ts-sfp-10g-bidi20.html">10G BiDi 20km</a><a href="rj45-copper-sfp.html">RJ45 Copper 1G/10G</a></div>
+<div><img src="assets/images/sfp-25g-sr.jpg" alt="25G and 40G"><h4>25G / 40G</h4><a href="ts-sfp-25g-sr.html">25G SFP28 SR</a><a href="ts-sfp-25g-lr.html">25G SFP28 LR</a><a href="ts-sfp-25g-bidi.html">25G BiDi 10–80km</a><a href="qtsa-adapter.html">QSFP to SFP+ Adapter</a></div>
+<div><img src="assets/images/qsfp28-100g-sr4.jpg" alt="100G QSFP28"><h4>100G</h4><a href="ts-qsfp28-100g-sr4.html">100G SR4</a><a href="ts-qsfp28-100g-cwdm4.html">100G CWDM4 2km</a><a href="ts-qsfp28-100g-lr4.html">100G LR4 10km</a><a href="ts-qsfp28-100g-bidi.html">100G BiDi 100m–80km</a></div>
+<div><img src="assets/images/qsfp28-aoc.jpg" alt="DAC and AOC cables"><h4>Cables &amp; Catalog</h4><a href="dac-direct-attach-cables.html">DAC 10G–100G</a><a href="aoc-active-optical-cables.html">AOC 10G–100G</a><a href="products.html">Full Catalog 10G–800G</a><a href="products.html#compatibility">Compatibility</a></div>
+</div></div>
+    <a href="products.html#compatibility">Compatibility</a>
+    <a href="distributors.html">For Distributors</a>
+    <a href="quality.html">Quality</a>
+    <a href="insights.html">Insights</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="btn teal">Request a quote</a>
+    </nav>
+  <button class="burger" aria-label="Toggle menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<main>
+<section class="page-hero"><div class="wrap">
+  <div class="crumb"><a href="index.html">Home</a><span>›</span><a href="insights.html">Insights</a><span>›</span><span>Unsupported transceiver warning</span></div>
+  <span class="eyebrow"><i></i> Compatibility guide · Module coding</span>
+  <h1>Unsupported Transceiver Warning: What It Means and How to Avoid It</h1>
+</div></section>
+
+<section><div class="wrap"><article class="article">
+<p class="meta">Taisun Optical · 28 December 2026 · Application note</p>
+
+<div class="answer"><p>An "unsupported transceiver" warning means the switch read the module's EEPROM, did not recognise the vendor ID stored in it, and is telling you so. The optics are usually fine. Often the link still comes up; on some platforms the port shuts down until you fit a module coded for that switch or change a setting. The fix is ordering the right coding in the first place.</p></div>
+
+<p>It tends to happen at the worst moment: rack cabled, change window closing, you plug in a good 10G SFP+ and the console fills with <code>%PHY-4-UNSUPPORTED_TRANSCEIVER</code>. Buyers have sent me screenshots of this at midnight, convinced the modules were dead. They weren't — the switch was objecting to the label inside the module, not the laser.</p>
+
+<h2>What is the switch actually checking?</h2>
+<p>Every SFP, SFP+ and QSFP module carries a small EEPROM with an identity card: vendor name, part number, serial number, wavelength, reach. When you insert the module, the switch reads that card and compares the vendor ID against a list it trusts. If the name on the card is not on the list, you get the warning. Nothing about the optical signal has been measured yet at that point.</p>
+<p>This is why two modules with identical specs — same 1310nm laser, same 10km reach — can behave differently in the same port. One was coded for Cisco, the other was coded for something else, or not coded at all. The hardware is the same. The identity card is not.</p>
+
+<h2>Will the link still work, or is the port dead?</h2>
+<p>That depends on the vendor. Some switches log the warning and pass traffic for years. Others error-disable the port and nothing moves until you intervene.</p>
+<div class="tbl-wrap"><table>
+<tr><th>Platform</th><th>Typical behaviour with an uncoded module</th><th>What to do</th></tr>
+<tr><td>Cisco</td><td>Warning in the log; on many models the port is err-disabled</td><td>Order Cisco-coded modules, or enable <code>service unsupported-transceiver</code> (support implications — see below)</td></tr>
+<tr><td>Arista</td><td>Usually accepts third-party optics, may log a notice</td><td>Code for Arista anyway if the switch is under a support contract</td></tr>
+<tr><td>Juniper</td><td>Often raises an alarm; link may still come up</td><td>Juniper-coded modules avoid the alarm noise</td></tr>
+<tr><td>HPE / Aruba</td><td>Varies by series; some are strict, some relaxed</td><td>Confirm the exact switch model before ordering</td></tr>
+<tr><td>MikroTik / Ubiquiti</td><td>Generally accept almost anything that fits</td><td>Generic coding is normally fine</td></tr>
+</table></div>
+<p>Behaviour also changes between firmware versions — a module that worked last year can start complaining after an upgrade. Test one coded sample on your actual firmware before rolling out a hundred ports.</p>
+
+<h2>What does "coded for Cisco" actually mean?</h2>
+<p>It means the EEPROM identity card is written so the switch recognises the module as a part it accepts — correct vendor ID, part number format and checksum. A properly coded module also reports DOM/DDM readings (temperature, TX/RX power) the way the switch expects, so your monitoring does not show nonsense values.</p>
+<p>Two honest caveats. Coded-compatible is not the switch vendor's own branded part, and no third-party supplier can promise the vendor will support it under their maintenance contract. And coding is per platform: Cisco-coded is not automatically right for Juniper. Mixed estate? Say so when ordering — we code each batch for the platform it will live in.</p>
+
+<h2>How do you avoid the warning on the next order?</h2>
+<p>Give your supplier three things and this problem mostly disappears:</p>
+<ul>
+<li><strong>The exact switch model</strong> — not just the brand. "Cisco" covers everything from a small Catalyst to a Nexus, and they do not all behave the same.</li>
+<li><strong>The firmware version</strong>, if you know it. It takes ten seconds to check and saves a return shipment.</li>
+<li><strong>Where the other end lands.</strong> Coding is checked per port, so each end needs coding for its own switch.</li>
+</ul>
+<p>Then test one piece in the real switch before the bulk order: check the log, DOM readings, pull traffic through it. Five minutes. We would rather ship one sample first than take back a box of fifty — samples start from 1 pc, with a batch test report and 2-year warranty. Our <a href="products.html#compatibility">compatibility list</a> shows the platforms we code for, and if you resell, the <a href="distributors.html">distributor page</a> explains how coding and private labeling work per batch.</p>
+
+<h2>Already stuck with a warning?</h2>
+<p>Do not throw the modules away. First check whether the link is passing traffic — often it is, and the warning is cosmetic. If the port is err-disabled on Cisco, <code>service unsupported-transceiver</code> will bring it up, but Cisco may decline support on that port while it is enabled. The cleaner answer is swapping in correctly coded modules at the next maintenance window. Not sure what coding you received? Send us a photo of the label — <a href="contact.html">ask before you reorder</a>.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq-list">
+    <details class="faq-item"><summary>What does "unsupported transceiver" mean?</summary><p>The switch read the module's EEPROM identity card and did not recognise the vendor ID, so it flags the module as unsupported. It is an identity check, not a measurement of the optical signal — the laser and receiver are usually working normally.</p></details>
+    <details class="faq-item"><summary>Will an unsupported transceiver still pass traffic?</summary><p>Often yes: many switches log the warning and run the link. But some platforms, notably many Cisco models, error-disable the port until you fit a correctly coded module or enable a workaround command.</p></details>
+    <details class="faq-item"><summary>How do I fix an unsupported transceiver warning?</summary><p>The reliable fix is a module coded for your exact switch platform, so the EEPROM vendor ID matches what the switch accepts. On Cisco there is also a service unsupported-transceiver command, but it can affect vendor support on that port.</p></details>
+    <details class="faq-item"><summary>Is a coded third-party module the same as the original brand module?</summary><p>No. Coding makes the switch recognise and accept the module, with correct DOM readings, but it remains a compatible third-party part — it does not carry the switch vendor's brand or their support coverage.</p></details>
+    <details class="faq-item"><summary>Can one module be coded for several switch brands at once?</summary><p>Generally no; the EEPROM holds one identity. If you run Cisco at one end and Juniper at the other, order each end coded for its own switch and keep the batches labelled separately.</p></details>
+</div>
+</article></div></section>
+
+<section id="contact"><div class="wrap"><div class="cta-band">
+  <div><h2>Not sure which part fits your link?</h2><p>Send us the switch model, fiber type and distance. We will confirm the right module and coding before quoting — samples start from 1 pc, with a batch test report and 2-year warranty.</p></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap">
+    <a class="btn" href="contact.html">Request a quote</a>
+    <a class="btn ghost" href="https://wa.me/8613421318494" target="_blank" rel="noopener" style="color:#04252b!important;background:var(--teal-2);border-color:var(--teal-2)">WhatsApp +86 134 2131 8494</a>
+  </div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><img src="assets/logo/logo-light.svg" alt="Taisun Optical"><p>Shenzhen Taisun Optical Technology Co., Ltd.<br>Professional optical module supplier · SFP to OSFP, 10G to 800G.</p></div>
+  <div><h5>Products</h5><a href="products.html">Full catalog</a><a href="qtsa-adapter.html">QSFP to SFP adapter</a><a href="products.html">10G / 25G modules</a><a href="products.html">400G / 800G modules</a></div>
+  <div><h5>Resources</h5><a href="distributors.html">For Distributors</a><a href="about.html">About</a><a href="quality.html">Quality &amp; Testing</a><a href="insights.html">Insights / all articles</a><a href="optical-module-applications.html">Optical module applications</a><a href="products.html#compatibility">Switch compatibility list</a><a href="products.html#faq">FAQ / common problems</a><a href="use-sfp-in-qsfp-port.html">How to use SFP in a QSFP port</a></div>
+  <div><h5>Contact</h5><a href="mailto:sales@taisunop.com">sales@taisunop.com</a><a href="https://wa.me/8613421318494" target="_blank" rel="noopener">WhatsApp +86 134 2131 8494</a><a href="contact.html">Contact details</a><span>Shenzhen, China</span></div>
+  <div class="bottom" style="grid-column:1/-1">© 2026 Taisun Optical. All specifications subject to the agreed datasheet for each order.</div>
+</div></footer>
+</body>
+</html>

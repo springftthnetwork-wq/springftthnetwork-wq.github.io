@@ -19,6 +19,22 @@
 .lang-switch a.active{background:var(--teal);color:#fff}
 .lang-switch a:hover:not(.active){color:var(--teal)}
 @media(max-width:900px){.lang-switch{margin-top:4px}}
+.banner{background:linear-gradient(120deg,#0b2a3c,#0e7c86);color:#fff;padding:56px 0}
+.banner .wrap{display:flex;gap:40px;align-items:center;flex-wrap:wrap}
+.banner .b-text{flex:1 1 420px}
+.banner .eyebrow{color:#bfe8ec}
+.banner h1{font-size:44px;line-height:1.12;margin:14px 0}
+.banner h1 em{font-style:normal;color:#7fe3ea}
+.banner .lead{color:#e6f4f6;line-height:1.6}
+.banner .cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
+.banner .btn{background:#fff;color:#0b2a3c;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none}
+.banner .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.75)}
+.banner .metrics{display:flex;gap:26px;flex-wrap:wrap;font-size:14px}
+.banner .metrics b{display:block;font-size:17px}
+.banner .metrics span{opacity:.85}
+.banner .b-imgs{flex:1 1 380px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.banner .b-imgs img{width:100%;height:150px;object-fit:cover;border-radius:14px}
+@media(max-width:760px){.banner h1{font-size:32px}.banner .b-imgs img{height:110px}}
 </style>
 <script type="application/ld+json">
 {
@@ -98,33 +114,28 @@
 </div></header>
 
 <main>
-<section class="hero"><div class="wrap">
-  <div>
-    <span class="eyebrow"><i></i> Professional optical module supplier · Shenzhen</span>
+<section class="banner"><div class="wrap">
+  <div class="b-text">
+    <span class="eyebrow">For distributors &amp; OEMs · Shenzhen</span>
     <h1>10G–800G optical transceivers <em>for distributors and OEMs</em></h1>
-    <p class="lead">SFP+ to OSFP modules and DAC/AOC cables, coded for major switch platforms, tested by lot, and available with your own labeling. Published specs, batch test reports, and a 2-year warranty — so your customers can deploy with confidence.</p>
+    <p class="lead">SFP+ to OSFP modules and DAC/AOC cables, coded for Cisco, Arista, Juniper and more. Samples from 1 pc, batch test report with every shipment, private labeling available.</p>
     <div class="cta">
-      <a href="products.html" class="btn">Explore the catalog →</a>
-      <a href="distributors.html" class="btn ghost">Become a distributor</a>
+      <a href="contact.html" class="btn">Request a Quote</a>
+      <a href="distributors.html" class="btn ghost">Distributor Terms</a>
     </div>
     <div class="metrics">
-      <div><b>10G–800G</b><span>SFP+ to OSFP</span></div>
-      <div><b>Samples from 1 pc</b><span>Standard MOQ 10 pcs</span></div>
-      <div><b>7–15 working days</b><span>Standard lead time</span></div>
-      <div><b>2-year warranty</b><span>30-day DOA replacement</span></div>
+      <div><b>24h</b><span>Quote reply</span></div>
+      <div><b>2-year</b><span>Warranty</span></div>
+      <div><b>30-day</b><span>DOA replacement</span></div>
+      <div><b>7–15 days</b><span>Standard lead time</span></div>
     </div>
-    <p class="sub">Quotes within 24 hours · Sample lead time 2–7 days, sample fee credited against your first order.</p>
   </div>
-  <aside class="hero-card" aria-label="Catalog overview">
-    <div class="hc-head"><b>Transceiver coverage</b><small>Updated 2026</small></div>
-    <div class="hc-row"><span class="k">10G / 25G</span><span class="bar"><i style="width:92%"></i></span><span class="v">SFP+ · SFP28</span></div>
-    <div class="hc-row"><span class="k">40G / 100G</span><span class="bar"><i style="width:84%"></i></span><span class="v">QSFP+ · QSFP28</span></div>
-    <div class="hc-row"><span class="k">200G</span><span class="bar"><i style="width:66%"></i></span><span class="v">QSFP56 · QSFP112</span></div>
-    <div class="hc-row"><span class="k">400G</span><span class="bar"><i style="width:78%"></i></span><span class="v">QSFP-DD · OSFP</span></div>
-    <div class="hc-row"><span class="k">800G</span><span class="bar"><i style="width:58%"></i></span><span class="v">OSFP · QSFP-DD</span></div>
-    <div class="hc-row"><span class="k">DAC / AOC</span><span class="bar"><i style="width:50%"></i></span><span class="v">Direct-attach cables</span></div>
-    <div class="hc-foot">Full parameters available on the product pages</div>
-  </aside>
+  <div class="b-imgs">
+    <img src="assets/images/qsfp28-100g-sr4.jpg" alt="100G QSFP28 transceiver">
+    <img src="assets/images/sfp-25g-sr.jpg" alt="25G SFP28 transceiver">
+    <img src="assets/images/qdd-400g-sr8.jpg" alt="400G QSFP-DD transceiver">
+    <img src="assets/images/qtsa-adapter.jpg" alt="QSFP to SFP+ adapter">
+  </div>
 </div></section>
 
 <section id="serve"><div class="wrap">

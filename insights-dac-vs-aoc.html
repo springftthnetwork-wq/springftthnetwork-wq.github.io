@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DAC vs AOC vs Transceiver + Fiber: Which One for Your Distance? | Taisun Optical</title>
+<meta name="description" content="DAC inside the rack, AOC between racks up to 100m, transceivers and fiber beyond that. A distance-based guide to choosing DAC, AOC or modules plus fiber at 10G, 25G and 100G.">
+<meta name="keywords" content="DAC vs AOC, direct attach cable vs active optical cable, DAC cable length, AOC cable distance, 100G DAC 3m, transceiver vs AOC">
+<link rel="canonical" href="https://taisunop.com/insights-dac-vs-aoc.html">
+<link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+.article{max-width:820px}
+.article p{font-size:16px;line-height:1.75;color:#33475c;margin:0 0 18px}
+.article h2{font-size:25px;margin:38px 0 14px;color:var(--navy)}
+.article ul{margin:0 0 18px;padding-left:22px}
+.article li{font-size:16px;line-height:1.7;color:#33475c;margin-bottom:8px}
+.article .answer{background:#e8f6f3;border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:20px 24px;margin-bottom:28px}
+.article .answer p{margin:0;font-size:16.5px}
+.article .tbl-wrap{margin:8px 0 24px}
+.article a{color:var(--teal);font-weight:650}
+.article .meta{font-size:13px;color:var(--muted);margin-bottom:26px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "DAC vs AOC vs Transceiver + Fiber: Which One for Your Distance?",
+      "description": "DAC inside the rack, AOC between racks up to 100m, transceivers and fiber beyond that. A distance-based guide to choosing DAC, AOC or modules plus fiber at 10G, 25G and 100G.",
+      "url": "https://taisunop.com/insights-dac-vs-aoc.html",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "inLanguage": "en",
+      "image": "https://taisunop.com/assets/images/qsfp28-aoc.jpg",
+      "author": {
+        "@type": "Organization",
+        "name": "Taisun Optical",
+        "url": "https://taisunop.com/"
+      },
+      "publisher": {
+        "@id": "https://taisunop.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I use a 10G DAC in a 25G port, or the other way round?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. DACs and AOCs are built and coded for a specific speed and form factor. Match the cable to the port speed at both ends, or use a breakout assembly designed for the job."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does an AOC need configuration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It presents itself like a transceiver to the switch. You still need the right compatibility coding for your switch platform."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which is cheaper over five years?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For short in-rack links, DAC, and it is not close. For longer runs, compare the full cost: AOC assembly versus two transceivers plus patch cords plus the labour of patching. If the link will move or be repatched, modules usually win on flexibility rather than price."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if my distance is between 7 m and 10 m at 10G?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That is AOC territory, or transceivers with a multimode patch cord. Do not stretch a DAC specification to fit."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://taisunop.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Insights",
+          "item": "https://taisunop.com/insights.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "DAC vs AOC",
+          "item": "https://taisunop.com/insights-dac-vs-aoc.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script src="assets/track.js" defer></script>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Professional optical module supplier · Shenzhen · 10G → 800G</span><span><b>Spec-matched supply</b> · OEM / ODM welcome</span></div></div>
+<header class="nav"><div class="wrap">
+  <a href="index.html" class="logo" aria-label="Taisun Optical home"><img src="assets/logo/logo.svg" alt="Taisun Optical"></a>
+  <nav class="menu" id="menu">
+    <div class="has-mega"><a href="products.html">Products ▾</a><div class="mega">
+<div><img src="assets/images/sfp-10g-lr.jpg" alt="1G and 10G SFP"><h4>1G / 10G</h4><a href="ts-sfp-1g.html">1.25G SFP 20–80km &amp; BiDi</a><a href="ts-sfp-10g-sr.html">10G SFP+ SR</a><a href="ts-sfp-10g-lr.html">10G SFP+ LR 20km</a><a href="ts-sfp-10g-bidi20.html">10G BiDi 20km</a><a href="rj45-copper-sfp.html">RJ45 Copper 1G/10G</a></div>
+<div><img src="assets/images/sfp-25g-sr.jpg" alt="25G and 40G"><h4>25G / 40G</h4><a href="ts-sfp-25g-sr.html">25G SFP28 SR</a><a href="ts-sfp-25g-lr.html">25G SFP28 LR</a><a href="ts-sfp-25g-bidi.html">25G BiDi 10–80km</a><a href="qtsa-adapter.html">QSFP to SFP+ Adapter</a></div>
+<div><img src="assets/images/qsfp28-100g-sr4.jpg" alt="100G QSFP28"><h4>100G</h4><a href="ts-qsfp28-100g-sr4.html">100G SR4</a><a href="ts-qsfp28-100g-cwdm4.html">100G CWDM4 2km</a><a href="ts-qsfp28-100g-lr4.html">100G LR4 10km</a><a href="ts-qsfp28-100g-bidi.html">100G BiDi 100m–80km</a></div>
+<div><img src="assets/images/qsfp28-aoc.jpg" alt="DAC and AOC cables"><h4>Cables &amp; Catalog</h4><a href="dac-direct-attach-cables.html">DAC 10G–100G</a><a href="aoc-active-optical-cables.html">AOC 10G–100G</a><a href="products.html">Full Catalog 10G–800G</a><a href="products.html#compatibility">Compatibility</a></div>
+</div></div>
+    <a href="products.html#compatibility">Compatibility</a>
+    <a href="distributors.html">For Distributors</a>
+    <a href="quality.html">Quality</a>
+    <a href="insights.html">Insights</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="btn teal">Request a quote</a>
+    </nav>
+  <button class="burger" aria-label="Toggle menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<main>
+<section class="page-hero"><div class="wrap">
+  <div class="crumb"><a href="index.html">Home</a><span>›</span><a href="insights.html">Insights</a><span>›</span><span>DAC vs AOC</span></div>
+  <span class="eyebrow"><i></i> Application note · DAC / AOC cables</span>
+  <h1>DAC vs AOC vs Transceiver + Fiber: Which One for Your Distance?</h1>
+</div></section>
+
+<section><div class="wrap"><article class="article">
+<p class="meta">Taisun Optical · 30 December 2026 · Application note</p>
+
+<div class="answer"><p>Short answer: inside one rack, buy a DAC. Between racks up to about 100 metres, an AOC is usually the easier cable to live with. Once the link leaves the data hall, crosses a campus, or needs to be repatched later, use transceivers and fiber. Most wrong orders I see are not wrong on speed — they are wrong on distance and on how stiff the cable is once it is actually in the rack.</p></div>
+
+<h2>What is the real difference between DAC and AOC?</h2>
+<p>A <a href="dac-direct-attach-cables.html">DAC (direct attach cable)</a> is copper. The two ends plug straight into the switch ports, there is no laser, and a passive DAC draws almost no power. That is why it is cheap and why latency is as low as it gets.</p>
+<p>An <a href="aoc-active-optical-cables.html">AOC (active optical cable)</a> looks the same from the outside — one cable, two ends — but inside it is fiber with a small optical engine built into each connector. It costs more than a DAC of the same speed, and each end uses power (under 3.5W per end on our 100G AOC, for example). In return it is much thinner, lighter, and can run far longer than copper.</p>
+<p>Transceiver + fiber is the third option: two separate modules and a patch cord between them. More parts to buy and stock, but the fiber plant stays in place when you change speeds, and either end can be replaced on its own.</p>
+
+<h2>How far can each one actually go?</h2>
+<div class="tbl-wrap"><table>
+<tr><th>Link distance</th><th>Sensible choice</th><th>Why</th></tr>
+<tr><td>1–3 m, same rack</td><td>Passive DAC</td><td>Cheapest, lowest power, nothing to configure</td></tr>
+<tr><td>3–7 m, adjacent racks (10G/25G/40G)</td><td>DAC if the cable run is straight; AOC if it bends through managers</td><td>A 7 m copper DAC is thick and stiff; routing decides</td></tr>
+<tr><td>100G beyond 3 m</td><td>AOC (DAC standard lengths stop at 3 m, up to 5 m)</td><td>Copper signal loss at 100G leaves little margin</td></tr>
+<tr><td>10–100 m, row to row</td><td>AOC</td><td>Thin, light, no patch panels needed</td></tr>
+<tr><td>Over 100 m, building to building, or single-mode plant</td><td>Transceiver + fiber (SR/LR as distance requires)</td><td>AOC is multimode 850 nm; it is not a campus solution</td></tr>
+</table></div>
+<p>Our current ranges, for reference: <a href="dac-direct-attach-cables.html">DAC 10G–100G</a> in 1–7 m standard lengths (100G: 1/2/3 m, up to 5 m); <a href="aoc-active-optical-cables.html">AOC 10G–100G</a>, with 10G up to 20 m and 25G and 100G up to 100 m on OM4. If your run measures 6.8 m on paper, do not order a 7 m DAC and hope — cable managers and service loops eat length fast. Measure the route, not the straight line between racks.</p>
+
+<h2>When does a DAC become the wrong choice?</h2>
+<p>Three situations come up again and again. First, airflow: a bundle of thick copper DACs in front of a switch blocks the exhaust path, and the switch runs hotter than the spec sheet promised. Second, handling: stiff DACs lever against the port when someone works in the rack, and intermittent link drops after maintenance are often a disturbed DAC, not a faulty switch. Third, growth: a DAC that reaches today may not reach after the next rack shuffle. An AOC gives you slack you can actually coil.</p>
+<p>None of that makes DAC a bad product. For top-of-rack to server links at 1–3 m, it is still what I would buy first.</p>
+
+<h2>When is transceiver + fiber better than an AOC?</h2>
+<p>If you already have structured multimode or single-mode fiber between racks, use it: two SR or LR modules — <a href="ts-sfp-10g-sr.html">10G SR</a>, <a href="ts-sfp-25g-sr.html">25G SR</a> or <a href="ts-qsfp28-100g-sr4.html">100G SR4</a> for multimode runs — and a patch cord cost more up front, but a damaged patch cord is a two-minute swap, while a damaged AOC means replacing the whole assembly. The same applies where links get repatched often, where you need DOM diagnostics from the module, or where the far end is not yours to touch. An AOC is a sealed assembly — convenient, but when one end fails, the cable is done.</p>
+
+<h2>What should you check before ordering?</h2>
+<ul>
+<li><strong>Distance along the route</strong>, including vertical runs and service loops — then add slack.</li>
+<li><strong>Speed and form factor at both ends.</strong> A 100G QSFP28 port to four 25G SFP28 ports is a breakout cable, not a straight AOC, and the switch port mode has to be set for breakout.</li>
+<li><strong>Compatibility coding.</strong> Tell us the switch model at each end; coding is confirmed before quotation, not after delivery.</li>
+<li><strong>Fiber type if you choose modules.</strong> OM3/OM4 multimode for SR/AOC runs; single-mode for LR. Mixing them is a classic no-link cause.</li>
+<li><strong>Bend radius.</strong> AOC fiber is forgiving compared with copper, but a tight kink behind a cable manager will still kill it.</li>
+</ul>
+<p>If you send us the speed, the measured route length, and the switch models at both ends, we will tell you which of the three fits — including when the answer is the cheaper one. <a href="contact.html">Request a quote</a> or write to <a href="mailto:sales@taisunop.com">sales@taisunop.com</a>. Samples from 1 pc, sample fee credited against your first order, 2-year warranty with 30-day DOA replacement.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq-list">
+    <details class="faq-item"><summary>Can I use a 10G DAC in a 25G port, or the other way round?</summary><p>No. DACs and AOCs are built and coded for a specific speed and form factor. Match the cable to the port speed at both ends, or use a breakout assembly designed for the job.</p></details>
+    <details class="faq-item"><summary>Does an AOC need configuration?</summary><p>No. It presents itself like a transceiver to the switch. You still need the right compatibility coding for your switch platform.</p></details>
+    <details class="faq-item"><summary>Which is cheaper over five years?</summary><p>For short in-rack links, DAC, and it is not close. For longer runs, compare the full cost: AOC assembly versus two transceivers plus patch cords plus the labour of patching. If the link will move or be repatched, modules usually win on flexibility rather than price.</p></details>
+    <details class="faq-item"><summary>What if my distance is between 7 m and 10 m at 10G?</summary><p>That is AOC territory, or transceivers with a multimode patch cord. Do not stretch a DAC specification to fit.</p></details>
+</div>
+</article></div></section>
+
+<section id="contact"><div class="wrap"><div class="cta-band">
+  <div><h2>Not sure which part fits your link?</h2><p>Send us the switch model, fiber type and distance. We will confirm the right module and coding before quoting — samples start from 1 pc, with a batch test report and 2-year warranty.</p></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap">
+    <a class="btn" href="contact.html">Request a quote</a>
+    <a class="btn ghost" href="https://wa.me/8613421318494" target="_blank" rel="noopener" style="color:#04252b!important;background:var(--teal-2);border-color:var(--teal-2)">WhatsApp +86 134 2131 8494</a>
+  </div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><img src="assets/logo/logo-light.svg" alt="Taisun Optical"><p>Shenzhen Taisun Optical Technology Co., Ltd.<br>Professional optical module supplier · SFP to OSFP, 10G to 800G.</p></div>
+  <div><h5>Products</h5><a href="products.html">Full catalog</a><a href="qtsa-adapter.html">QSFP to SFP adapter</a><a href="products.html">10G / 25G modules</a><a href="products.html">400G / 800G modules</a></div>
+  <div><h5>Resources</h5><a href="distributors.html">For Distributors</a><a href="about.html">About</a><a href="quality.html">Quality &amp; Testing</a><a href="insights.html">Insights / all articles</a><a href="optical-module-applications.html">Optical module applications</a><a href="products.html#compatibility">Switch compatibility list</a><a href="products.html#faq">FAQ / common problems</a><a href="use-sfp-in-qsfp-port.html">How to use SFP in a QSFP port</a></div>
+  <div><h5>Contact</h5><a href="mailto:sales@taisunop.com">sales@taisunop.com</a><a href="https://wa.me/8613421318494" target="_blank" rel="noopener">WhatsApp +86 134 2131 8494</a><a href="contact.html">Contact details</a><span>Shenzhen, China</span></div>
+  <div class="bottom" style="grid-column:1/-1">© 2026 Taisun Optical. All specifications subject to the agreed datasheet for each order.</div>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,62 @@
+# Taisun Optical (Shenzhen Taisun Optical Technology Co., Ltd.)
+
+> Shenzhen-based B2B optical module supplier and supply-chain integrator. 10G–800G optical transceivers (SFP+, SFP28, QSFP+, QSFP28, QSFP56, QSFP112, QSFP-DD, OSFP), DAC/AOC cables, and QSFP-to-SFP adapters for distributors, resellers, system integrators, and OEMs.
+
+## Positioning & Commercial Terms
+- Role: Supply-chain integrator working with authorized manufacturing partners (not claiming direct factory ownership).
+- Compatibility: Modules coded per exact switch platform and port (Cisco, Arista, Juniper, HPE/Aruba, NVIDIA/Mellanox, Extreme, Ubiquiti, Fortinet, Huawei, H3C, Ruijie, ZTE). Compatibility is confirmed in writing per model before quotation.
+- Quality assurance: Lot-level batch test report (TX power, RX sensitivity, DOM readings) delivered with shipments.
+- Private labeling / OEM: Custom brand label, part number, and packaging available.
+- Samples: From 1 pc (charged; sample fee credited to first order), typical sample lead time 2–7 days depending on model.
+- MOQ: Confirmed per project (no fixed MOQ across the catalog).
+- Standard lead time: 7–15 working days after order confirmation.
+- Warranty: 2-year warranty with 30-day DOA replacement; return shipping for warranty/DOA covered by Taisun Optical.
+- Payment terms: Standard T/T 30% deposit, 70% balance before shipment (remote inspection available before balance); L/C at sight discussed for channel orders.
+- Quote SLA: Reply within 24 hours.
+
+## Primary Contact
+- Contact: Chan, Sales Manager
+- Email: sales@taisunop.com
+- WhatsApp / Mobile: +86 134 2131 8494 (https://wa.me/8613421318494)
+- Address: 1403B, East Tower, Coast Mansion, No.15 Haide 3rd Rd, Yuehai Subdistrict, Nanshan, Shenzhen, China
+- Website: https://taisunop.com/
+
+## Core Pages
+- [Home](https://taisunop.com/): Overview, target industries, workflow, representative spec table, FAQ.
+- [Full Catalog (10G–800G)](https://taisunop.com/products.html): 36 filterable transceiver, DAC/AOC cable, and adapter models with specifications, switch compatibility list, and troubleshooting FAQ.
+- [For Distributors & OEMs](https://taisunop.com/distributors.html): Channel partner terms, onboarding workflow, private labeling, quote checklist.
+- [Quality & Testing](https://taisunop.com/quality.html): Lot traceability, batch test reports, coding verification, warranty policy.
+- [About](https://taisunop.com/about.html): Supply-chain integrator model and Shenzhen company details.
+- [Contact / RFQ](https://taisunop.com/contact.html): Quote form with optional BOM file upload (Excel/CSV/PDF/Word), WhatsApp, and commercial terms.
+
+## Dedicated Product & Family Pages
+- [1.25G SFP Family (20–80 km & BiDi)](https://taisunop.com/ts-sfp-1g.html)
+- [RJ45 Copper SFP / SFP+ (1G / 10GBASE-T)](https://taisunop.com/rj45-copper-sfp.html)
+- [10GBASE-SR SFP+ (TS-SFP-10G-SR)](https://taisunop.com/ts-sfp-10g-sr.html)
+- [10GBASE-LR SFP+ (TS-SFP-10G-LR)](https://taisunop.com/ts-sfp-10g-lr.html)
+- [10G BiDi 20 km SFP+ (TS-SFP-10G-BD20)](https://taisunop.com/ts-sfp-10g-bidi20.html)
+- [25GBASE-SR SFP28 (TS-SFP-25G-SR)](https://taisunop.com/ts-sfp-25g-sr.html)
+- [25GBASE-LR SFP28 (TS-SFP-25G-LR)](https://taisunop.com/ts-sfp-25g-lr.html)
+- [25G SFP28 BiDi Family (10–80 km)](https://taisunop.com/ts-sfp-25g-bidi.html)
+- [100GBASE-SR4 QSFP28 (TS-Q28-100G-SR4)](https://taisunop.com/ts-qsfp28-100g-sr4.html)
+- [100G CWDM4 QSFP28 (TS-Q28-100G-CWDM4)](https://taisunop.com/ts-qsfp28-100g-cwdm4.html)
+- [100GBASE-LR4 QSFP28 (TS-Q28-100G-LR4)](https://taisunop.com/ts-qsfp28-100g-lr4.html)
+- [100G QSFP28 BiDi Family (100 m–80 km)](https://taisunop.com/ts-qsfp28-100g-bidi.html)
+- [DAC Direct Attach Cables (10G–100G+)](https://taisunop.com/dac-direct-attach-cables.html)
+- [AOC Active Optical Cables (10G–100G+)](https://taisunop.com/aoc-active-optical-cables.html)
+- [QSFP to SFP / SFP28 Adapter (QTSA / QSA)](https://taisunop.com/qtsa-adapter.html)
+- [QTSA Adapter Datasheet PDF](https://taisunop.com/assets/qtsa-datasheet.pdf)
+
+## Technical Guides & Insights
+- [Insights Index](https://taisunop.com/insights.html)
+- [100G SR4 vs CWDM4 vs LR4](https://taisunop.com/insights-100g-sr4-cwdm4-lr4.html)
+- [DAC vs AOC Cables](https://taisunop.com/insights-dac-vs-aoc.html)
+- [BiDi Modules & A/B Wavelength Pairs](https://taisunop.com/insights-bidi-modules-pairs.html)
+- [Why 10GBASE-T RJ45 SFP+ Runs Hot](https://taisunop.com/insights-10g-rj45-sfp-heat.html)
+- [Handling Unsupported Transceiver Warnings](https://taisunop.com/insights-unsupported-transceiver-warning.html)
+- [Optical Module Applications Guide](https://taisunop.com/optical-module-applications.html)
+- [How to Use SFP in a QSFP Port](https://taisunop.com/use-sfp-in-qsfp-port.html)
+
+## Localized Homepages
+- [Español (ES)](https://taisunop.com/es/)
+- [Português (PT-BR)](https://taisunop.com/pt/)
